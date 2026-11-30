@@ -1,0 +1,5 @@
+# AN images are not stored in this repository; cite by frame
+images/
+*.jpg
+*.png
+__pycache__/

@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Build the codebook of the Victor Emmanuel II - Prince Napoleon code (1867-1873)
+from the transcribed telegrams, and check it.
+
+Input:  data/groups.tsv     one row per cipher group: frame, pos, code, value, note
+        data/telegrams.tsv  one row per telegram
+Output: data/dictionary.tsv one row per code: code, value(s), occurrences, frames, status
+        stdout              summary, conflicts and homophones
+
+Each value comes from the decipherment written above the groups on the copy
+(Archives nationales 400AP/162). A code read twice with different values is a
+'conflict': either a misreading by us, a slip by the decipherer, or a real
+change of key. Conflicts are listed, never resolved silently.
+"""
+import csv
+import collections
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+
+
+def norm(v: str) -> str:
+    """Normalise a value for comparison (case, apostrophes, accents kept)."""
+    return v.strip().lower().replace("’", "'")
+
+
+def stem(v: str) -> str:
+    """Rough stem used only to tell inflection variants from real conflicts."""
+    import unicodedata
+    v = norm(v)
+    for art in ("l'", "le ", "la "):
+        if v.startswith(art):
+            v = v[len(art):]
+    for art in (" l'",):
+        if v.endswith(art):
+            v = v[: -len(art)]
+    v = "".join(c for c in unicodedata.normalize("NFD", v) if unicodedata.category(c) != "Mn")
+    return v.rstrip("s").rstrip("e")
+
+
+def load_groups():
+    with open(DATA / "groups.tsv", encoding="utf-8") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+def build(rows):
+    by_code = collections.defaultdict(list)
+    for r in rows:
+        code = r["code"].strip()
+        if not code.isdigit():
+            continue
+        by_code[int(code)].append(r)
+    out = []
+    for code in sorted(by_code):
+        occ = by_code[code]
+        values = collections.Counter(norm(r["value"]) for r in occ)
+        uncertain = any("uncertain" in (r.get("note") or "") or r["value"].endswith("?") for r in occ)
+        if len(values) > 1 and len({stem(v) for v in values}) == 1:
+            status = "variant"  # same word, different inflection or article in the label
+        elif len(values) > 1:
+            status = "conflict"
+        elif len(occ) > 1:
+            status = "confirmed"  # same value in two or more places
+        else:
+            status = "single"
+        if uncertain and status != "conflict":
+            status += "+uncertain"
+        out.append({
+            "code": code,
+            "value": " | ".join(v for v, _ in values.most_common()),
+            "occurrences": len(occ),
+            "frames": ",".join(sorted({f'{r["frame"]}:{r["pos"]}' for r in occ})),
+            "status": status,
+        })
+    return out
+
+
+def homophones(dic):
+    by_value = collections.defaultdict(list)
+    for d in dic:
+        if d["status"] != "conflict":
+            by_value[d["value"]].append(d["code"])
+    return {v: c for v, c in by_value.items() if len(c) > 1}
+
+
+def main():
+    rows = load_groups()
+    dic = build(rows)
+    with open(DATA / "dictionary.tsv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, ["code", "value", "occurrences", "frames", "status"], delimiter="\t")
+        w.writeheader()
+        w.writerows(dic)
+    frames = sorted({r["frame"] for r in rows})
+    st = collections.Counter(d["status"].split("+")[0] for d in dic)
+    print(f"telegrams: {len(frames)}   groups: {len(rows)}   distinct codes: {len(dic)}")
+    print(f"codes confirmed (2+ same value): {st['confirmed']}   variants: {st['variant']}   single: {st['single']}   conflicts: {st['conflict']}")
+    codes = [d["code"] for d in dic]
+    print(f"code range: {min(codes)}-{max(codes)}")
+    print("\nconflicts:")
+    for d in dic:
+        if d["status"] == "conflict":
+            print(f"  {d['code']}: {d['value']}  ({d['frames']})")
+    print("\nhomophones (several codes, same value):")
+    for v, c in sorted(homophones(dic).items()):
+        print(f"  {v}: {', '.join(map(str, c))}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

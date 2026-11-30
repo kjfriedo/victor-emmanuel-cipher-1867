@@ -1,0 +1,74 @@
+code	value	occurrences	frames	status
+20	mais	2	4363:17,4363:35	confirmed
+89	or	1	4363:11	single
+99	vous	1	4364:30	single
+107	on ne	1	4363:6	single
+114	porté	1	4364:46	single
+172	veut	1	4363:7	single
+230	on a	1	4364:39	single
+243	on | ou	4	4363:28,4364:14,4364:2,4364:45	conflict
+283	signature	1	4364:22	single
+287	si	5	4363:5,4364:1,4364:13,4364:35,4364:55	confirmed
+291	touché	1	4364:12	single
+331	les | le	3	4363:30,4364:15,4364:3	variant
+340	li	1	4363:21	single
+429	da	1	4363:23	single
+440	quant	1	4364:38	single
+445	date	1	4364:10	single
+485	en	1	4363:10	single
+569	mort	1	4364:25	single
+580	moins	1	4364:37	single
+614	qui	1	4363:22	single
+615	que	1	4363:26	single
+620	non	3	4363:33,4364:23,4364:53	confirmed
+628	pour	1	4363:18	single
+629	pas	1	4363:8	single
+729	ainsi	1	4364:32	single
+731	tion	1	4363:24	single
+751	tenti?	1	4363:31	single+uncertain
+753	valait	1	4364:36	single
+783	vous	2	4364:56,4364:8	confirmed
+833	aujourd'hui	2	4363:41,4364:43	confirmed
+834	au	2	4363:36,4364:26	confirmed
+838	aurez	1	4364:31	single
+896	arrêter	1	4363:19	single
+909	cette	1	4364:52	single
+930	?	1	4364:51	single+uncertain
+936	du	2	4364:41,4364:6	confirmed
+957	traiter	1	4363:3	single
+962	encore	1	4364:17	single
+973	espère	1	4364:29	single
+980	exigez	1	4363:25	single
+1011	ce qui	1	4363:12	single
+1095	aurait	1	4364:44	single
+1110	fait	1	4363:13	single
+1154	et	1	4364:11	single
+1205	au	1	4364:42	single
+1214	même	1	4363:4	single
+1217	plus de	1	4363:15	single
+1367	justifie | justice | justifier	3	4364:28,4364:58,4364:9	variant
+1411	?	1	4363:32	single+uncertain
+1415	toute	1	4364:27	single
+1520	très?	1	4363:39	single+uncertain
+1584	supérieur	1	4363:40	single
+1601	à la	1	4364:47	single
+1614	payer	1	4363:9	single
+1617	réel	1	4363:38	single
+1625	prix	1	4363:37	single
+1646	quelles	1	4364:7	single
+1694	pouvait	1	4364:57	single
+1781	à	1	4363:2	single
+2102	insistez	1	4364:54	single
+2120	à	1	4364:49	single
+2141	jour	2	4364:21,4364:24	confirmed
+2239	il faut	1	4364:18	single
+2269	perdre	1	4363:14	single
+2399	ven	2	4364:40,4364:5	confirmed
+2402	actif	3	4363:27,4364:34,4364:50	confirmed
+2488	cours	2	4364:20,4364:48	confirmed
+2551	continuez	1	4363:1	single
+2661	francs	1	4363:16	single
+2731	a | à	3	4363:34,4364:16,4364:4	variant
+2741	calculé | calculer	2	4363:29,4364:19	variant
+2760	chiffre	1	4363:20	single
+2777	augmentation	1	4364:33	single

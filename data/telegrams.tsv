@@ -108,3 +108,5 @@ frame	date	time	from	to	office_no	groups	plaintext_on_copy	note	key
 4166	1876-12-31	10h15 matin	Rome Palais Royal	Comte de Moncalieri, Paris	23	0	clear	Printed tape in clear: New Year wishes	
 4167	1877-04-09		Rome			0	clear	letter	
 4170	1877-12-31	9h45	Roma	Comte de Moncalieri, Paris	27	0	clear	Printed tape in clear: New Year thanks	
+4363	1878-12-24	midi 1/2	Paris, 86 bd Malesherbes (Prince Napoléon)	Philis(?), Rome, Hôtel Europe, place d'Espagne	minute	41	yes: the Prince's minute, codes written above the words to be enciphered ('chiffrer mots soulignés')	NOT the King's code: the Prince's own minute in a smaller code (codes up to 2760), with the cipher written over the underlined words. Identified: the key is 400AP/169 R01/R02 (Table à chiffrer / à déchiffrer, December 1862; = R05/R06 'B'): 20 Mai-s, 89 or, 99 vou-s, 107 on ne, 114 port-é, 172 veu-t all agree (frames MIC039000187, 188). Continues on 4364.	D
+4364	1878-12-24	continuation of 4363	Paris (Prince Napoléon)	Rome	minute p. 2	58	yes (codes over the underlined words)	Signed Moncalieri. Main codes only; several struck alternatives omitted. Key D.	D

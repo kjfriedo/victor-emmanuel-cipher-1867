@@ -1,22 +1,29 @@
-# The code of Victor Emmanuel II and Prince Napoléon, 1867–1873
+# The codes of Victor Emmanuel II and Prince Napoléon, 1867–1878
 
 Jozef Krajčovič (`kjfriedo`), with an AI model (Claude). Work in progress, started 30 November 2026.
 
 ## The source
 **Archives nationales (Paris), 400AP/162, dossier "Victor-Emmanuel II, roi d'Italie"** (Fonds Napoléon, papers of Prince Napoléon-Jérôme; inventory FRAN_IR_053754). The dossier is digitized and online in the AN *Salle des inventaires virtuelle*. The pages are cited here by their microfilm frame `DAFANCH97_MIC036004062` and so on; in the tables, `frame` = the last four digits. **No images are stored in this repository.** To see a page, open the [AN viewer for the Fonds Napoléon](https://www.siv.archives-nationales.culture.gouv.fr/siv/IR/FRAN_IR_053754), go to 400AP/162, choose "Consulter les archives numérisées associées", and go to the frame.
 
-Frames 4062–4143 hold the telegrams from King Victor Emmanuel II to his son-in-law Prince Napoléon. They include:
+Frames 4062–4170 hold the telegrams from King Victor Emmanuel II to his son-in-law Prince Napoléon. They include:
 - copies made by the French *Cabinet des dépêches* (Ministère de l'Intérieur), August 1867 – March 1868: Turin and Florence to Paris, on the Nigra–Malaret affair, the Mentana crisis and the French return to Rome;
-- Italian, Swiss and British telegraph forms, 1870–1873 (Florence and Turin → Nyon/Prangins, "Comte de Moncalieri"; Rome → London).
+- Italian, Swiss, British and French telegraph forms, 1870–1877 (Florence, Turin, Rome and Naples → Nyon/Prangins, London and Paris; "Comte de Moncalieri"; from 1874 often sent to Count Vimercati in Paris with a cover note, "je vous prie transmettre dépêche chiffrée suivante au Prince Napoléon").
+
+Frames 4363–4364 are a minute by the Prince himself (Paris, 24 December 1878), with code numbers written over the words to encipher.
 
 **On most copies the value of each group is written above it**, often with the plaintext below. So each telegram is a ciphertext–plaintext pair, and the codebook can be rebuilt from them.
 
-## Two keys
-The telegrams use **two different keys** of the same kind:
-- **Key A, August 1867 – March 1868** (the French copies). For example, *de* = 1034, *des* = 663, *te* = 6995.
-- **Key B, December 1870 – 1872** (the Italian, Swiss and British forms). For example, *de* = 7546, *des* = 5120, *te* = 643.
+## Four keys
+| key | dates | frames | system | example |
+|---|---|---|---|---|
+| **A** | Aug 1867 – Mar 1868 | 4062–4092 | the King's code, codes 182–10224 | *de* = 1034, *te* = 6995 |
+| **B** | Dec 1870 – Nov 1877 | 4096–4169 | the King's second code, codes 18–13420 | *de* = 7546, *te* = 643 |
+| **C** | 31 May 1873 | 4116 (inner dispatch) | a dispatch signed "Émile", forwarded unread by the King ("chiffrée selon chiffre que je ne connais pas"); codes 28–13476 | *au* = 317, *amiral* = 505 |
+| **D** | 24 Dec 1878 | 4363–4364 | the Prince's own code: **AN 400AP/169, registers R01/R02** (December 1862; = R05/R06 "B") | 20 *Mai(s)*, 89 *or*, 99 *vou(s)*, 107 *on ne*, 114 *port(é)*, 172 *veu(t)* |
 
-Of the 51 codes first read in key B, five also occur in key A, and all five have a different value there (for example 7546 = *instruction* in A, *de* in B). The two keys are kept apart: `telegrams.tsv` gives the key of each telegram, and the script builds one dictionary per key.
+Key D was identified by looking up six of its codes in the code books of 400AP/169 (frames `DAFANCH97_MIC039000187`–`188`): all six agree. Keys A, B and C are not in those books.
+
+A and B share five codes, and each has a different value in the other key (for example 7546 = *instruction* in A, *de* in B). The script builds one dictionary per key.
 
 ## The code
 Both keys are numeric codes with groups of up to five digits (key A 182–10224, key B 50–13416). They have homophones: in key A, for example, *à* = 182, 1483 and 7977. They also have syllable and suffix groups, which the clerk marks with "=". Examples: 482 = *-r*, 262 = *-e*, and 6248 2954 = *Mena-bre(a)*.
@@ -28,7 +35,7 @@ Both keys are numeric codes with groups of up to five digits (key A 182–10224,
 
 So the codebook is in alphabetical order within short sections, such as columns or pages, but the sections are numbered in a shuffled order. This is neither a plain one-part nor a fully two-part code. The overall rank correlation of code and alphabetical order is only +0.10 (`scripts/order_test.py`; shuffled 95 % range ±0.07). It means that an unknown code can sometimes be placed by its neighbours inside a run.
 
-Key B has too few codes yet for this test.
+Key B shows a weaker version of the same pattern: 64 % for neighbouring codes, falling to 53 % at a distance of 50.
 
 The code is **not** any of the codes already known in the Prince's papers:
 - the 1859 Prince key (BnF NAF 11355; see `dbourdeau/cyphersolver`, `targets/eugenie1859/kjfriedo/`);
@@ -60,16 +67,25 @@ Status per code in the dictionaries:
 - Uncertain digits are marked `uncertain` in the note.
 
 ## Progress (30 November 2026)
-Frames 4062–4103 are done; frames 4104–4143 are still to do (`docs/TODO.md`).
+All cipher telegrams in frames 4062–4170 are transcribed, plus the minute on 4363–4364. Frames 4171–4446 hold letters and the succession file, not cipher telegrams.
 
-| key | telegrams with groups | groups | distinct codes | confirmed at 2+ places | conflicts |
+| key | pages with groups | groups | distinct codes | confirmed at 2+ places | conflicts |
 |---|---|---|---|---|---|
 | A (1867–1868) | 28 | 1,468 | 761 | 219 | 8 |
-| B (1870–1872) | 5 | 150 | 133 | 10 | 0 |
+| B (1870–1877) | 43 | 1,645 | 868 | 208 | 34 |
+| C (1873) | 1 | 135 | 106 | 15 | 1 |
+| D (1878) | 2 | 99 | 73 | 11 | 1 |
 
-These counts are pages, not telegrams: a telegram that runs over two or three pages counts once per page. Nine more frames are in clear, empty, or a second exposure.
+These counts are per page: a telegram that runs over two or three pages counts once per page. About forty more frames are in clear, empty, or second exposures; `telegrams.tsv` lists them all.
 
-Frame 4103 (London, 3 January 1872) is a first pass only: its figures are large and overlap, and every group needs a second reading. All of this is one reader's work. A second reader has not checked it.
+**How the values were obtained.** For key A, and for about half of the key B pages, the value of each group is written above it on the copy. Some key B telegrams have no labels at all: frames 4129, 4131, 4134, 4136, 4138–4139, 4142 and 4147. On those pages the groups were aligned one to one with the clear text written on a separate sheet. The note column says `aligned` for each such group. These values are weaker evidence than written labels, and many of the 34 key B conflicts come from them.
+
+**A check on the transcription.** Frame 4127 is the received telegraph form of the dispatch copied with values on 4122–4123. Its 109 groups agree with the labelled copy group for group (`scripts/compare_copies.py`).
+
+**What is still weak:**
+- 4103 and 4111–4112 are first passes;
+- key B has 34 conflicts, listed by `build_dictionary.py`;
+- everything is one reader's work and has had no second reader.
 
 ## Licence
 Tables, script and text: CC BY 4.0, Jozef Krajčovič. The documents themselves: Archives nationales, 400AP/162, cited by frame and not reproduced.

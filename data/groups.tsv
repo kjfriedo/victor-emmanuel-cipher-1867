@@ -195,7 +195,7 @@ frame	pos	code	value	note
 4066	37	7257	pour le	third digit long s = 5
 4066	38	8835	maîtrise	last digit long s = 5; 3/9 ambiguous in this hand
 4066	39	482	r	marked '=', label 'er'?
-4066	40	7799	que de	reading uncertain (7799 = change in 4063); 3/9 ambiguous in this hand
+4066	40	7733?	que de	read 7799 but 7799 = change(é) in 4063 and 4081; in this hand 3 looks like 9, so probably 7733 or similar; uncertain
 4066	41	4636	prendre	3/9 ambiguous in this hand
 4066	42	3003	le	3/9 ambiguous in this hand
 4066	43	8900	pas	3/9 ambiguous in this hand
@@ -979,3 +979,167 @@ frame	pos	code	value	note
 4078	104	9450	si elle	5 as long s
 4078	105	6220	croit	
 4078	106	2240	nécessaire	
+4079	1	3185	proclamation	5 as long s
+4079	2	2604	a été	
+4079	3	5137	communiqué	5 as long s
+4079	4	6644	au	
+4079	5	7804	chargé d'affaires	
+4079	6	1034	de	
+4079	7	6405	France	5 as long s
+4079	8	9257	qui	5 as long s
+4079	9	1532	doit	5 as long s; cf. 1534 = doit être
+4079	10	8680	l'	
+4079	11	473	avoir	
+4079	12	9251	transmis	5 as long s
+4079	13	6931	à son	
+4079	14	2593	gouvernement	5 as long s
+4079	15	3530	je pense	5 as long s
+4079	16	6011	que	
+4079	17	2946	Ste	
+4079	18	5671	fa	5 as long s
+4079	19	7068	ni	
+4079	20	6637	en	
+4079	21	1445	aura	5 as long s
+4079	22	1550	donné	55 as long s
+4079	23	411	résumé	
+4079	24	6461	aux	
+4079	25	3854	journaux	5 as long s
+4080	1	6339	je	
+4080	2	6995	te	5 as long s
+4080	3	808	prie	
+4080	4	6784	de faire	
+4080	5	5033	remettre	5 as long s
+4080	6	8432	immédiatement	
+4080	7	7977	à	
+4080	8	10221	Chr Nigra	
+4080	9	3123	pour	
+4080	10	10063	Gal Lamarmora	
+4080	11	3843	dépêche	
+4080	12	6544	suivante	5 as long s
+4080	13	3050	signé	5 as long s
+4080	14	262	e	
+4080	15	6248	Mena	label struck and rewritten
+4080	16	2954	bre	5 as long s
+4080	17	182	a	
+4080	18	2751	«	label is an opening quotation mark; 5 as long s
+4080	19	8367	je	
+4080	20	808	prie	
+4080	21	10063	Gal Lamarmora	
+4080	22	1034	de	
+4080	23	4636	prendre	
+4080	24	4197	connaissance	
+4080	25	7135	de toutes	5 as long s
+4080	26	3761	précédentes	
+4080	27	3843	dépêches	
+4080	28	7956	à	5 as long s
+4080	29	10221	Nigra	
+4080	30	503	et	5 as long s
+4080	31	814	principalement	
+4080	32	1034	de	
+4080	33	536	celle	5 as long s
+4080	34	242	d'	
+4080	35	3540	hier	5 as long s
+4080	36	5693	dimanche	5 as long s
+4080	37	5629	envers	5 as long s; clear text 'pour'; uncertain
+4080	38	2766	Empereur	
+4080	39	7533	insiste	5 as long s
+4080	40	612	z	
+4080	41	2909	sur	
+4080	42	2039	promesse	
+4080	43	3609	faite	
+4080	44	8257	de ne pas	5 as long s
+4080	45	6849	être	
+4080	46	4423	attaqué	
+4080	47	4530	sur notre	5 as long s
+4080	48	2094	parole	
+4080	49	6585	observé	5 as long s
+4080	50	262	e	
+4081	1	414	de ne rien	
+4081	2	4551	susciter	5 as long s
+4081	3	482	r	
+4081	4	7715	contre	5 as long s
+4081	5	2593	gouvernement	5 as long s
+4081	6	9011	pontifical	
+4081	7	1853	repousse	5 as long s
+4081	8	4823	ant	
+4081	9	6241	même	
+4081	10	3003	le	
+4081	11	3860	les	label as written; clear text 'le plébiscite'
+4081	12	5478	ple	5 as long s
+4081	13	7202	bis	
+4081	14	1679	cite	
+4081	15	4357	exposez	5 as long s
+4081	16	612	z	
+4081	17	6011	que	
+4081	18	942	demain	
+4081	19	4006	ou	
+4081	20	2504	après	5 as long s
+4081	21	942	demain	
+4081	22	3860	les	
+4081	23	855	volontaires	55 as long s
+4081	24	1455	auront	55 as long s
+4081	25	9130	probablement	
+4081	26	6862	évacué	
+4081	27	878	territoire	
+4081	28	9011	pontifical	
+4081	29	1455	auront	55 as long s
+4081	30	656	déposé	5 as long s
+4081	31	4990	les	
+4081	32	5241	armes	5 as long s
+4081	33	502	s	5 as long s
+4081	34	3462	et	
+4081	35	7148	devenu	
+4081	36	3229	in	
+4081	37	4339	offensifs	
+4081	38	2266	avec	
+4081	39	3705	cela	5 as long s
+4081	40	260	position	
+4081	41	491	est	
+4081	42	7799	changé	
+4081	43	2867	et il	
+4081	44	3406	n'y	
+4081	45	1445	aura	5 as long s
+4081	46	7417	plus	
+4081	47	5517	raison	5 as long s
+4081	48	7259	pour les	5 as long s
+4081	49	836	uns	
+4081	50	8996	ni	
+4081	51	7259	pour les	5 as long s
+4081	52	6455	autres	55 as long s
+4081	53	1034	de	
+4081	54	7711	continue	
+4081	55	482	r	
+4081	56	4318	occupation	
+4081	57	6046	dans tous les cas	
+4081	58	2073	engage	
+4081	59	612	z	
+4081	60	2766	l'Empereur	
+4081	61	3420	à ne	
+4081	62	1111	rien	
+4081	63	5104	décide	5 as long s
+4081	64	482	r	
+4081	65	5855	et ne	55 as long s
+4081	66	1111	rien	
+4081	67	323	publie	
+4081	68	3901	de ses	
+4081	69	5106	décision	5 as long s
+4081	70	2254	avant	5 as long s
+4082	1	9221	que	
+4082	2	4141	conseil	
+4082	3	663	des	
+4082	4	2821	ministres	
+4082	5	634	ait	
+4082	6	6638	faire connaître	
+4082	7	6030	dans	
+4082	8	4445	quelle	5 as long s
+4082	9	6736	manière	
+4082	10	2277	on	
+4082	11	6276	puisse	
+4082	12	6306	résoudre	
+4082	13	351	question	5 as long s
+4082	14	3554	honorable	55 as long s
+4082	15	6253	ment	5 as long s
+4082	16	7259	pour les	5 as long s
+4082	17	5713	deux	5 as long s
+4082	18	1311	nation	
+4082	19	7330	»	label is a closing quotation mark

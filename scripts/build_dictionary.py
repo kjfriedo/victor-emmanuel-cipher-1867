@@ -42,6 +42,19 @@ def stem(v: str) -> str:
     return v.rstrip("s").rstrip("r").rstrip("e")
 
 
+def close(vals):
+    """True if all labels are spelling or inflection variants of one word
+    (common prefix of 5+ letters, e.g. 'continuent' / 'continue', 'envoyé' / 'envoie'),
+    or one label is the end of the other (e.g. 'rait' / 'ait')."""
+    import os
+    vals = [stem(v) for v in vals]
+    pre = os.path.commonprefix(vals)
+    if len(pre) >= 5:
+        return True
+    vals = sorted(set(vals), key=len)
+    return len(vals) == 2 and len(vals[0]) >= 3 and vals[1].endswith(vals[0])
+
+
 def contained(vals):
     """True if every label is a word-level part of the longest one (e.g. 'pas' / 'pas de')."""
     vals = sorted(vals, key=len)
@@ -66,7 +79,7 @@ def build(rows):
         occ = by_code[code]
         values = collections.Counter(norm(r["value"]) for r in occ)
         uncertain = any("uncertain" in (r.get("note") or "") or r["value"].endswith("?") for r in occ)
-        if len(values) > 1 and (len({stem(v) for v in values}) == 1 or contained(list(values))):
+        if len(values) > 1 and (len({stem(v) for v in values}) == 1 or contained(list(values)) or close(list(values))):
             status = "variant"  # same word: other inflection, article, or a longer label
         elif len(values) > 1:
             status = "conflict"

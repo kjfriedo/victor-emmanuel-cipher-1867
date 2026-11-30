@@ -1630,7 +1630,7 @@ frame	pos	code	value	note
 4105	11	8237	rai	
 4105	12	4348	encore	
 4105	13	4855	la	
-4105	14	9393	semaine	lower edge cut on the image; 9393 = résoudre in 4097; uncertain
+4105	14	9893	semaine	read 9393 at the cut lower edge; 9893 = semaine (labelled) in 4143
 4105	15	5925	après	uncertain
 4106	1	11666	Vim	
 4106	2	2840	er	marked '='
@@ -2743,7 +2743,7 @@ frame	pos	code	value	note
 4142	29	2478	été prévenu	aligned; uncertain
 4142	30	6933	je	aligned
 4142	31	6088	serai	aligned
-4142	32	10311	Rome	aligned; 10299 = Rome in 4103, 4107, 4132; uncertain
+4142	32	10311	Rome	aligned; 10311 = Rome (labelled) in 4143
 4142	33	6415	premiers	aligned
 4142	34	9471	jours	aligned (9471 = jours in 4096)
 4142	35	513	février	aligned
@@ -2767,3 +2767,34 @@ frame	pos	code	value	note
 4142	53	2594	venir	aligned
 4142	54	6947	ou	aligned
 4142	55	1883	non	aligned
+4143	1	4989	je	
+4143	2	9318	reste	
+4143	3	10311	Rome	also aligned 10311 = Rome in 4142
+4143	4	4163	toute	
+4143	5	9645	cette	
+4143	6	9893	semaine	9393 = semaine in 4105 (cut edge): that reading was probably wrong
+4143	7	9225	jusqu'à	
+4143	8	4786	dimanche	
+4143	9	9920	soir	
+4143	10	8501	fais	
+4143	11	5613	attention	
+4143	12	7912	que	
+4143	13	10929	ton	
+4143	14	5900	arrivée	
+4143	15	8547	ici	
+4143	16	54	n	
+4143	17	2536	éveil	label 'éveil'
+4143	18	5068	le	
+4143	19	7797	pas de	
+4143	20	4733	soupçons	
+4143	21	1943	nouvelle	
+4143	22	7747	que j'ai	
+4143	23	3474	reçue	
+4143	24	3705	du	
+4143	25	10587	dehors	
+4143	26	9982	sont	
+4143	27	6062	satisfaisant	
+4143	28	8501	fais	
+4143	29	979	comme	
+4143	30	10698	tu	
+4143	31	239	crois	

@@ -1556,7 +1556,7 @@ frame	pos	code	value	note
 4102	10	634	lettre?	label unclear; digits uncertain
 4102	11	215	auprès d'eux?	label unclear; uncertain
 4102	12	2545	ceux?	label unclear; uncertain
-4102	13	4842	?	no label read; uncertain
+4102	13	4842	l'	label unclear here; 4842 = l' in 4116 and fits the text (l'interprète / l'armée d'occupation)
 4102	14	8885	interprète	
 4102	15	9132	de mes	
 4102	16	6981	sentiments	
@@ -1699,7 +1699,7 @@ frame	pos	code	value	note
 4110	8	6681	a dit à	
 4110	9	10146	Saint	
 4110	10	8095	Pol	
-4110	11	4842	?	label unclear ('C'?); uncertain
+4110	11	4842	l'	label unclear here; 4842 = l' in 4116 and fits the text (l'interprète / l'armée d'occupation)
 4110	12	5865	armée d'occupation	
 4110	13	7072	Prince	
 4110	14	2110	peut	
@@ -1853,3 +1853,156 @@ frame	pos	code	value	note
 4112	29	6563	sauver	same reading as 'besoin de': one is misread; uncertain
 4112	30	5068	le	
 4112	31	7963	pays	first pass; uncertain
+4116	1	4989	je	
+4116	2	3516	reçois	
+4116	3	5013	dépêche	
+4116	4	10832	suivante	
+4116	5	9700	chiffrée	
+4116	6	3473	selon	
+4116	7	9615	chiffre?	labels over this stretch are loosely placed; uncertain
+4116	8	7836	que je ne connais?	uncertain
+4116	9	5288	?	uncertain
+4116	10	7795	pas	label struck ('Milan'?); 7795 = pas in 4096
+4116	11	6933	je	
+4116	12	643	te	
+4116	13	4842	l'	
+4116	14	2830	envoie	
+4116	15	463	tel quel	
+4116	16	1449	M.	
+4116	17	9249	?	label a name (Ju...?); uncertain
+4116	18	4957	donne?	uncertain
+4116b	1	317	au	
+4116b	2	13086	Prince Napoléon	
+4116b	3	2713	Président?	label struck; uncertain
+4116b	4	1425	très	
+4116b	5	2580	pressant	
+4116b	6	701	à	
+4116b	7	2326	recevoir	
+4116b	8	2605	Président	
+4116b	9	505	amiral	
+4116b	10	653	n'a	
+4116b	11	757	pas	
+4116b	12	1833	ouvert	
+4116b	13	375	lettre	
+4116b	14	701	à	
+4116b	15	1481	dit	
+4116b	16	2699	communi	
+4116b	17	2231	que	
+4116b	18	1702	rai	marked '='
+4116b	19	701	à	
+4116b	20	2795	conseil	
+4116b	21	2002	ministres	
+4116b	22	1902	dimanche	
+4116b	23	2075	ne	
+4116b	24	13476	fera?	label struck; uncertain
+4116b	25	757	pas	
+4116b	26	2231	que	
+4116b	27	835	cela	
+4116b	28	76	fasse	
+4116b	29	1036	difficultés	
+4116b	30	505	amiral	
+4116b	31	2414	est	
+4116b	32	1587	parti	
+4116b	33	936	sans	
+4116b	34	1897	explication	
+4116b	35	505	amiral	
+4116b	36	1155	et	
+4116b	37	1059	amis	
+4116b	38	1443	vous?	label 'vres'; uncertain
+4116b	39	3047	promis?	uncertain
+4116b	40	687	par	
+4116b	41	789	Ade	
+4116b	42	202	lon	
+4116b	43	496	sont	
+4116b	44	2703	avis	
+4116b	45	2231	que	
+4116b	46	1115	vous	
+4116b	47	285	aill	
+4116b	48	731	iez	marked '='
+4116b	49	701	à	
+4116b	50	1891	Mille	
+4116b	51	470	mont	
+4116b	52	114	puis	
+4116b	53	114	puis	
+4116b	54	647	Paris	
+4116b	55	651	arrivez	
+4116b	56	701	à	
+4116b	57	1891	Mille	
+4116b	58	470	mont	
+4116b	59	836	parai	
+4116b	60	1903	tra	
+4116b	61	1809	spirituel	
+4116b	62	743	ensuite	
+4116b	63	537	intime	
+4116b	64	487	comm	
+4116b	65	2495	andera?	label 'ra'?; uncertain
+4116b	66	1896	oppos	
+4116b	67	1929	ant	
+4116b	68	651	arrivez	
+4116b	69	2566	rez?	uncertain
+4116b	70	208	à	
+4116b	71	647	Paris	
+4116b	72	120	dans	
+4116b	73	1706	de	
+4116b	74	503	bonnes	
+4116b	75	2130	conditions	
+4116b	76	495	commencez	
+4116b	77	687	par	
+4116b	78	647	Paris	
+4116b	79	2749	expose	
+4116b	80	701	à	
+4116b	81	1353	manifest	
+4116b	82	2412	ation	
+4116b	83	701	à	
+4116b	84	1061	intervention	
+4116b	85	1665	de	
+4116b	86	594	autorité	
+4116b	87	721	gêner	
+4116b	88	813	votre	
+4116b	89	1238	liberté	
+4116b	90	505	amiral	
+4116b	91	2795	conseil	
+4116b	92	751	il est	
+4116b	93	2600	avec	
+4116b	94	178	Pcesse Clotilde	
+4116b	95	28	de plus	
+4116b	96	1250	il	
+4116b	97	1434	craint	
+4116b	98	1563	mauvaise	
+4116b	99	685	disposition	
+4116b	100	115	du	
+4116b	101	2795	conseil	
+4116b	102	505	amiral	
+4116b	103	687	part	
+4116b	104	2613	à la	
+4116b	105	1594	campagne	
+4116b	106	2581	retour	
+4116b	107	2715	lundi	
+4116b	108	1971	pour	
+4116b	109	1024	savoir	
+4116b	110	2355	réponse	
+4116b	111	1115	vous	
+4116b	112	1200	de Mal?	uncertain
+4116b	113	1686	chambre	
+4116b	114	894	pro	
+4116b	115	2536	ro	
+4116b	116	275	gé	
+4116b	117	2116	jusqu'à	
+4116b	118	118	jeudi	
+4116b	119	1570	agitation	
+4116b	120	1155	et	
+4116b	121	2562	inter	
+4116b	122	2144	pe	
+4116b	123	2514	lla	
+4116b	124	1742	tion	
+4116b	125	2526	possible	
+4116b	126	118	jeudi	
+4116b	127	1168	gauche	
+4116b	128	1667	irritée	
+4116b	129	354	contre le	
+4116b	130	1587	parti	
+4116b	131	2682	au sujet du	
+4116b	132	1563	mauvais	
+4116b	133	1679	article	
+4116b	134	115	du	
+4116b	135	1840	pays	

@@ -2713,11 +2713,11 @@ frame	pos	code	value	note
 4140	39	8906	pour être	
 4140	40	9653	changé	
 4142	1	11327	merci	11327 = merci in 4132
-4142	2	2952	je vous prie	cover note, by comparison with 4147/4151 (9416 = je vous prie): homophone?; uncertain
+4142	2	2952	je vous prie?	cover note; by comparison with 4147/4151/4154 (9416 = je vous prie); uncertain
 4142	3	3344	transmettre	cover note
 4142	4	4939	dépêche chiffrée	cover note; order fixed by the clear cover note on 4152
 4142	5	10832	suivante	cover note; order fixed by the clear cover note on 4152 ('remettre suivante dépêche chiffrée')
-4142	6	12635	au Prince Napoléon?	cover note; uncertain
+4142	6	12635	Napoléon	cover note; 12635 = Napoléon in 4154
 4142	7	9466	je vous	bracketed on the tape; the decipherer struck 'je vous salue'
 4142	8	6055	salue?	bracketed on the tape; uncertain
 4142	9	5770	suis	aligned; uncertain
@@ -3001,3 +3001,59 @@ frame	pos	code	value	note
 4151	86	9809	secrète	
 4151	87	11592	ment	
 4151	88	8912	possible	
+4154	1	9416	je vous prie	cover note
+4154	2	3344	transmettre	cover note
+4154	3	3078	Prince	cover note; 3078 = Prince in 4119
+4154	4	12635	Napoléon	cover note
+4154	5	10832	suivante	cover note
+4154	6	4939	dépêche chiffrée	cover note
+4154	7	9466	je vous	cover note
+4154	8	6055	salue	cover note
+4154	9	6933	je	
+4154	10	643	te	
+4154	11	2979	prie de	
+4154	12	11162	suspendre	
+4154	13	4163	toute	
+4154	14	2615	espèce de	
+4154	15	4132	négociation	
+4154	16	1812	car le	
+4154	17	3013	prix	
+4154	18	7081	est	
+4154	19	6562	exorbitant	
+4154	20	3163	d'ailleurs	
+4154	21	7023	des	
+4154	22	1113	circonstances	
+4154	23	9739	favorables	
+4154	24	4037	se	
+4154	25	2752	présent	
+4154	26	11695	ent	label unclear ('ent'); uncertain
+4154	27	8640	et j'	label 'et j'' : 8640 = et je in 4117, 4123
+4154	28	2620	espère	
+4154	29	1558	faire	
+4154	30	3651	beaucoup	
+4154	31	1302	mieux	
+4154	32	11327	merci	
+4154	33	7011	de	
+4154	34	10951	ta	
+4154	35	7700	peine	
+4154	36	643	te	
+4154	37	2736	préviendr?	label 'préviens'; uncertain
+4154	38	3893	drai	uncertain
+4154	39	7555	de ce que	
+4154	40	6802	j'	
+4154	41	327	aurai	
+4154	42	8750	fait	
+4154	43	3319	remets	
+4154	44	799	à	
+4154	45	13094	Nigra	
+4154	46	11993	papiers	
+4154	47	4391	en lui	
+4154	48	566	disant	
+4154	49	3660	de les	
+4154	50	2830	envoyer	
+4154	51	6988	à	label unclear; 6988 = r in 4151; uncertain
+4154	52	10299	Rome	
+4154	53	321	au	
+4154	54	1335	Ministre des Affaires étrangères	
+4154	55	7235	à mon	
+4154	56	9043	adresse	

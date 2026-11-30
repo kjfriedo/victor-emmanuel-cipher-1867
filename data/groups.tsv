@@ -2189,7 +2189,7 @@ frame	pos	code	value	note
 4121	30	6707	pouvoir	
 4121	31	3798	en	
 4121	32	2830	envoyer	
-4121	33	2364	de plus	marked '='; label '-ñ'?; uncertain
+4121	33	2364	r	marked '='; 2364 = r (labelled) in 4151: envoye-r
 4121	34	9103	de plus	
 4121	35	1210	mais	
 4121	36	10698	tu	
@@ -2760,7 +2760,7 @@ frame	pos	code	value	note
 4142	46	10698	tu	aligned
 4142	47	9599	pourras	aligned
 4142	48	9496	juger	aligned
-4142	49	6988	s'	aligned; uncertain
+4142	49	6988	s'	aligned; 6988 = r (labelled) in 4151; uncertain
 4142	50	10338	il	aligned; uncertain
 4142	51	643	te	aligned
 4142	52	1612	convient	aligned
@@ -2850,7 +2850,7 @@ frame	pos	code	value	note
 4147	50	6183	serais	aligned
 4147	51	5293	content	aligned
 4147	52	3155	d'en	aligned; uncertain
-4147	53	6988	finir	aligned; a hand annotation over this group; uncertain
+4147	53	6988	finir?	aligned; 6988 = r (labelled) in 4151: alignment here uncertain
 4147	54	2819	avec	aligned
 4147	55	6943	mes	aligned
 4147	56	4492	dettes	aligned
@@ -2891,3 +2891,113 @@ frame	pos	code	value	note
 4147	91	9343	réussite	aligned
 4147	92	9466	je vous	aligned
 4147	93	3815	embrasse	aligned
+4149	1	9466	je vous	cover note, aligned
+4149	2	6055	salue	cover note, aligned
+4149	3	4536	et vous	cover note, aligned
+4149	4	2979	prie de	cover note, aligned; 2979 = prie de in the decipherer's margin note on 4103
+4149	5	3344	remettre	cover note, aligned
+4149	6	10832	la dépêche?	cover note, aligned; with 4939 = 'la dépêche suivante'; uncertain which is which
+4149	7	4939	suivante?	cover note, aligned; uncertain
+4149	8	317	au	cover note, aligned (317 = au in key C)
+4149	9	12739	Prince Napoléon	cover note, aligned; 13086 = Prince Napoléon in 4111
+4149	10	11327	merci	
+4149	11	5013	dépêche	
+4149	12	6400	si je	
+4149	13	327	aurai	
+4149	14	6563	besoin de	
+4149	15	10801	toi	
+4149	16	8951	pour	
+4149	17	9054	affaire	
+4149	18	3760	emprunt	
+4149	19	4989	je	
+4149	20	643	te	
+4149	21	6826	télégraphie	
+4149	22	8237	rai	
+4151	1	9416	je vous prie	cover note
+4151	2	3344	transmettre	cover note
+4151	3	10832	la dépêche?	cover note; uncertain
+4151	4	4939	suivante?	cover note; uncertain
+4151	5	1780	au	cover note; 317 = au in 4149
+4151	6	12739	Prince Napoléon	cover note
+4151	7	9466	je vous	cover note
+4151	8	6055	salue	cover note
+4151	9	12956	je n'	label like 'A Monsieur'?; uncertain
+4151	10	5039	ai	label 'j'ai'; uncertain
+4151	11	9528	pas réussi	labels 'pas' 'réussi' over 9528/6466; uncertain
+4151	12	6466	à me	uncertain
+4151	13	5614	arrange	
+4151	14	2819	avec	
+4151	15	3102	Bal	
+4151	16	3705	du	
+4151	17	8118	ino	
+4151	18	1651	car il	
+4151	19	7081	est	
+4151	20	7055	en	
+4151	21	8769	hostilité	
+4151	22	8475	avec le	
+4151	23	1360	ministre des finances	
+4151	24	4989	je	
+4151	25	643	te	
+4151	26	2979	prie de	
+4151	27	9664	cherche	
+4151	28	7408	de faire	
+4151	29	9054	affaire	
+4151	30	7630	que je	
+4151	31	6020	désirerai	
+4151	32	6701	pourtant	
+4151	33	4965	sans	label 'sans' over a struck word
+4151	34	2932	publicité	
+4151	35	10182	j'ai	
+4151	36	6563	besoin	
+4151	37	9855	sept	
+4151	38	1379	millions	
+4151	39	3465	rembours	
+4151	40	7264	ables	
+4151	41	4170	un	
+4151	42	6998	par	
+4151	43	4725	année	
+4151	44	2819	avec	
+4151	45	8882	intérêt	
+4151	46	799	à	
+4151	47	978	commence	
+4151	48	6988	r	labelled 'r': 6988 aligned as 'finir' in 4147 and 's'' in 4142 was wrong or a homophone
+4151	49	6864	du	
+4151	50	6415	premier	
+4151	51	4937	janvier	
+4151	52	4725	année	
+4151	53	2867	prochaine	
+4151	54	4989	je	
+4151	55	6020	désirerai	
+4151	56	7720	que ce	
+4151	57	7191	fût	
+4151	58	6064	sans	
+4151	59	8738	hypothèque	
+4151	60	1777	car je	
+4151	61	6183	serai	
+4151	62	4103	obligé de	
+4151	63	8738	hypothéque	
+4151	64	2364	r	marked '='
+4151	65	6943	mes	
+4151	66	6751	biens	
+4151	67	3052	privés	
+4151	68	11522	voilà	
+4151	69	11584	mes	
+4151	70	5342	conditions	
+4151	71	4815	je désire savoir?	uncertain
+4151	72	838	celles?	uncertain
+4151	73	5120	des	
+4151	74	8467	autres	
+4151	75	8429	aussitôt que	
+4151	76	10698	tu	
+4151	77	6074	sauras	
+4151	78	2363	quelque chose	
+4151	79	6887	télégraphie-moi	
+4151	80	1266	mais je	
+4151	81	643	te	
+4151	82	3567	recommande	
+4151	83	7720	que ce	
+4151	84	9946	soit le	
+4151	85	7046	plus	
+4151	86	9809	secrète	
+4151	87	11592	ment	
+4151	88	8912	possible	

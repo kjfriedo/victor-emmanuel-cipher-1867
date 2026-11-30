@@ -51,6 +51,7 @@ So the codebook used in 1867–1873 does not survive among those books.
 | `data/dictionary_A.tsv`, `data/dictionary_B.tsv` | generated: one row per code with its value(s), occurrences and status, for each key |
 | `scripts/build_dictionary.py` | builds the two dictionaries and lists conflicts and homophones |
 | `scripts/block_test.py` | local alphabetical order of neighbouring codes |
+| `data/key_D_book_check.tsv` | key D codes looked up in 400AP/169 R02, with a verdict per code |
 | `scripts/order_test.py` | overall rank correlation of code and alphabetical order, with a shuffle control |
 
 Run: `python3 scripts/build_dictionary.py`, then `python3 scripts/block_test.py`.
@@ -60,6 +61,31 @@ Status per code in the dictionaries:
 - `single`: one occurrence;
 - `variant`: the same word with a different inflection or article in the interlinear label;
 - `conflict`: different values. This is either a misreading by us or a slip on the copy. Conflicts are listed, never resolved silently.
+
+## Key D read from the code book (30 November 2026)
+The Prince's minute of 24 December 1878 (frames 4363–4364) has 73 distinct codes. Each was looked up in the decipher register **400AP/169 R02** (Table à déchiffrer, December 1862; frames `DAFANCH97_MIC039000187`–`214`). The result is in `data/key_D_book_check.tsv`.
+
+| result | codes |
+|---|---|
+| book entry agrees with the word in the minute | 67 |
+| partial agreement (2661 *francs* / book *franch-*; 1625 *prix* / book *pris(e)*) | 2 |
+| disagreement: 614 (minute *li-qui-da-tion*, book *pu*), 729 (minute *ainsi*, book *régen-*), 834 (minute *au*, book *c'est de*) | 3 |
+| word struck in the minute (1781) | 1 |
+
+Nine of the 67 agree only because the book corrected my first reading of the Prince's handwriting:
+- 243 *on*;
+- 331 *les*;
+- 751 + 1411 *ren-te*;
+- 909 *certes*;
+- 930 = the question mark;
+- 1205 *ou*;
+- 1601 *à ce*;
+- 1646 *que l'on*;
+- 1694 *paraît*.
+
+The notes in `groups.tsv` mark each of these. The three disagreements may be the Prince's slips, other registers, or misreadings of his figures. They have not been resolved.
+
+So key D is confirmed as R01/R02 of 400AP/169. The book was still in use in 1878, sixteen years after it was made.
 
 ## Reading conventions
 - Several clerks write **5 as a long ſ**. Every such digit is noted in `groups.tsv`. In one hand (frames 4066, 4085, 4086) 3 looks like 9 and 1 like 7; the notes say where this was corrected from another telegram.

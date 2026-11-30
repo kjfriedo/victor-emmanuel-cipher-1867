@@ -3274,11 +3274,11 @@ frame	pos	code	value	note
 4363	25	980	exigez	
 4363	26	615	que	
 4363	27	2402	actif	
-4363	28	243	ou	
+4363	28	243	on	label first read 'ou', corrected from the code book 400AP/169 R02
 4363	29	2741	calculé	
-4363	30	331	le	'70000 f' in clear
-4363	31	751	tenti?	'751-1411'
-4363	32	1411	?	second part of the same word; uncertain
+4363	30	331	les	'70000 f' in clear; label first read 'le', corrected from the code book 400AP/169 R02
+4363	31	751	ren	'751-1411'; label first read 'tenti?', corrected from the code book 400AP/169 R02
+4363	32	1411	te	second part of the same word; uncertain; label first read '?', corrected from the code book 400AP/169 R02
 4363	33	620	non	
 4363	34	2731	à	'77f86' in clear
 4363	35	20	mais	
@@ -3294,7 +3294,7 @@ frame	pos	code	value	note
 4364	4	2731	a	
 4364	5	2399	ven	'vendu' = 2399-936
 4364	6	936	du	
-4364	7	1646	quelles	
+4364	7	1646	que l'on	label first read 'quelles', corrected from the code book 400AP/169 R02
 4364	8	783	vous	
 4364	9	1367	justifie	
 4364	10	445	date	
@@ -3329,20 +3329,20 @@ frame	pos	code	value	note
 4364	39	230	on a	
 4364	40	2399	ven	
 4364	41	936	du	
-4364	42	1205	au	
+4364	42	1205	ou	label first read 'au', corrected from the code book 400AP/169 R02
 4364	43	833	aujourd'hui	
 4364	44	1095	aurait	
 4364	45	243	on	
 4364	46	114	porté	
-4364	47	1601	à la	
+4364	47	1601	à ce	label first read 'à la', corrected from the code book 400AP/169 R02
 4364	48	2488	cours	
 4364	49	2120	à	
 4364	50	2402	actif	
 4364	51	930	?	uncertain
-4364	52	909	cette	
+4364	52	909	certes	label first read 'cette', corrected from the code book 400AP/169 R02
 4364	53	620	non	
 4364	54	2102	insistez	
 4364	55	287	si	
 4364	56	783	vous	
-4364	57	1694	pouvait	
+4364	57	1694	paraît	label first read 'pouvait', corrected from the code book 400AP/169 R02
 4364	58	1367	justifier	

@@ -1,52 +1,134 @@
 code	value	occurrences	frames	status
+50	n'a	1	4099:9	single
+215	auprès d'eux?	1	4102:11	single+uncertain
 221	crains	1	4096:17	single
+421	florence	1	4099:21	single
+442	dire	1	4103:15	single
 550	souhaite	1	4096:2	single
-643	te	1	4097:7	single
+634	lettre?	1	4102:10	single+uncertain
+643	te	3	4097:7,4102:8,4103:2	confirmed
+744	ce que	1	4099:3	single
+799	à	1	4099:20	single
 954	comme vous voyez	1	4096:13	single
+1006	écrire	1	4099:12	single
+1040	envois?	1	4103:33	single+uncertain
 1113	circonstances	1	4096:32	single
 1182	clo	1	4096:26	single
+1216	maintenant	1	4099:19	single
 1266	mais je	1	4096:16	single
 1360	ministre des finances	1	4096:19	single
+1412	moment	1	4103:26	single
+1416	je vous prie de	1	4103:52	single
+1558	faire	1	4099:11	single
+1766	campagne	1	4103:13	single+uncertain
 1770	anglais	1	4096:15	single
+1777	car je	1	4103:55	single
 1826	ne	1	4096:20	single
 2173	question	1	4097:17	single
+2377	?	1	4102:6	single+uncertain
+2472	prié	1	4103:50	single+uncertain
 2484	et	1	4096:29	single
 2494	venez	1	4096:8	single
+2545	ceux?	1	4102:12	single+uncertain
+2670	veulent	1	4103:38	single
+2726	vendu	1	4103:11	single
 2756	présente	1	4096:34	single
+2833	avoir	1	4103:23	single
+2888	prompt	1	4103:53	single+uncertain
+2914	revoir?	1	4102:9	single+uncertain
+3214	réponse	1	4103:54	single+uncertain
+3249	réponse	1	4103:24	single+uncertain
+3353	re	1	4103:31	single+uncertain
+3386	continue	1	4103:30	single+uncertain
 3661	manière	1	4097:13	single
 4037	le	1	4096:33	single
 4094	soit	1	4096:21	single
 4163	toute	1	4097:12	single
 4277	occupe	2	4096:12,4097:2	confirmed
+4497	deux	1	4103:6	single+uncertain
+4629	et ils	1	4103:37	single+uncertain
+4842	?	1	4102:13	single+uncertain
 4855	la	1	4097:16	single
+4884	demande	1	4103:41	single
 4936	je m'	2	4096:11,4097:1	confirmed
-4989	je	1	4097:6	single
-5120	des	1	4096:3	single
+4989	je	3	4097:6,4102:7,4103:1	confirmed
+5013	dépêches	1	4103:21	single
+5116	déjà	1	4103:17	single+uncertain
+5120	des	2	4096:3,4103:32	confirmed
 5467	bientôt	1	4097:10	single
 5580	répond	1	4097:8	single
+5591	entreprise	1	4103:57	single+uncertain
 5614	arranger	1	4096:39	single
+5641	de chercher?	1	4103:51	single+uncertain
+5874	as	1	4103:10	single+uncertain
+5894	venu	1	4103:28	single+uncertain
+6016	désire	1	4099:5	single
+6064	sans	1	4103:22	single
+6091	si	1	4102:1	single
+6132	savoir	1	4099:2	single
+6438	à l'	1	4099:13	single
+6495	expédié	1	4103:19	single
+6618	dois	1	4103:56	single
+6716	à	1	4103:35	single
+6850	empereur	1	4102:4	single
+6936	leur	1	4103:18	single
 6974	pas	1	4096:23	single+uncertain
-6985	les	1	4096:31	single
-7011	de	1	4096:25	single
+6981	sentiments	1	4102:16	single
+6985	les	3	4096:31,4103:46,4103:5	confirmed
+7006	prie de	1	4103:3	single+uncertain
+7011	de	2	4096:25,4103:29	confirmed
 7023	des	1	4096:14	single
+7033	dis-lui et?	1	4102:5	single+uncertain
+7081	est	1	4103:27	single
+7141	général	1	4099:15	single
+7227	il se	1	4099:17	single
 7273	de l'	1	4096:38	single
 7546	de	3	4096:28,4096:9,4097:3	confirmed
+7624	que je les	1	4103:48	single
+7747	que j'ai	1	4103:16	single
 7753	passer	1	4096:10	single
 7795	pas	1	4096:22	single
+7841	que le	1	4103:25	single
+7863	qu'à	1	4099:10	single
 7904	que ceux	1	4096:6	single
 7916	qu'ils sont	1	4096:18	single
+8069	plusieurs	1	4103:20	single
+8107	ingénieurs	1	4103:7	single+uncertain
 8237	rai	1	4097:9	single
 8429	aussitôt que	1	4096:30	single
+8462	avais	1	4103:49	single
+8488	auxquels	1	4103:8	single
+8522	et de leur	1	4103:14	single+uncertain
 8700	et vous	1	4096:1	single
 8701	et de	1	4097:11	single
+8851	intendant	1	4099:14	single
+8885	interprète	1	4102:14	single
+8907	pour la	1	4099:6	single
+8984	pour faire	1	4099:1	single
 9054	affaire	2	4096:24,4097:5	confirmed
 9125	que vous	1	4096:7	single
+9132	de mes	1	4102:15	single
 9393	résoudre	1	4097:15	single
 9471	jours	1	4096:5	single
+9575	?	1	4103:34	single+uncertain
+9634	charge	1	4103:40	single
+9664	cherche	1	4103:4	single
 9739	favorables	1	4096:36	single
+9999	chevaux	1	4103:47	single+uncertain
 10041	ront	1	4096:35	single
+10213	s'en	1	4103:39	single
+10238	s'il	1	4103:43	single+uncertain
 10272	j'espère	1	4096:37	single
+10299	rome	1	4103:36	single
+10681	trouve | trouvé	2	4099:18,4103:45	variant
+10698	tu	4	4099:4,4099:8,4102:2,4103:9	confirmed
 10929	ton	1	4097:4	single
+10957	ta	1	4103:12	single+uncertain
 11080	ti	1	4096:27	single
 11146	tâcherai	1	4097:14	single
+11283	vois	1	4102:3	single
 11362	meilleurs	1	4096:4	single
+11492	ont	1	4103:44	single+uncertain
+11871	leurs	1	4103:42	single
+11905	villa	1	4099:7	single
+13416	visone	1	4099:16	single

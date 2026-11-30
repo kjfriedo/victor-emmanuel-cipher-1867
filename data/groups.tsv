@@ -1859,9 +1859,9 @@ frame	pos	code	value	note
 4116	4	10832	suivante	
 4116	5	9700	chiffrée	
 4116	6	3473	selon	
-4116	7	9615	chiffre?	labels over this stretch are loosely placed; uncertain
-4116	8	7836	que je ne connais?	uncertain
-4116	9	5288	?	uncertain
+4116	7	9615	chiffre	label 'chiffrant'/'chiffre'
+4116	8	7836	que je ne	labels over this stretch loosely placed; reading from context
+4116	9	5288	connais	5288 = connais in 4121
 4116	10	7795	pas	label struck ('Milan'?); 7795 = pas in 4096
 4116	11	6933	je	
 4116	12	643	te	
@@ -2154,7 +2154,7 @@ frame	pos	code	value	note
 4119	96	6985	les	
 4119	97	1196	lettres?	uncertain
 4119	98	11530	vont	
-4119	99	2847	?	label unclear; uncertain
+4119	99	2847	bien	label unclear here; 2847 = bien in 4132 (decipherer's correction)
 4119	100	7004	?	label unclear; uncertain
 4119	101	1721	?	label unclear; uncertain
 4121	1	4989	je	written like 4689 (cf. 4119)
@@ -2289,7 +2289,7 @@ frame	pos	code	value	note
 4123	56	3887	embarrasse	
 4123	57	4096	un peu	
 4123	58	1622	c'est que le	
-4123	59	12564	Bella Caracciolo	clear text on 4125: "le Bella Carriciolo"
+4123	59	12564	Bella Caracciolo	"clear text on 4125: ""le Bella Carriciolo"""
 4123	60	186	n'a pas	
 4123	61	8218	accepté	
 4123	62	3213	aller	
@@ -2437,3 +2437,67 @@ frame	pos	code	value	note
 4132	42	2847	bien	decipherer first wrote 2487, struck it
 4132	43	3887	embarrassé	
 4132	44	13420	Victor Emmanuel	
+4134	1	9463	je vous préviens	aligned; uncertain
+4134	2	8841	ce même?	aligned; uncertain
+4134	3	6994	ministère	aligned
+4134	4	9547	risque	aligned; uncertain
+4134	5	1826	de me?	aligned; 1826 = ne in 4096; uncertain
+4134	6	11397	compromettre	aligned; uncertain
+4134	7	7797	ne voit pas de?	aligned; 7797 = pas de in 4123; uncertain
+4134	8	6419	bon	aligned (6419 = bon augure in 4110)
+4134	9	4353	oeil	aligned; uncertain
+4134	10	1879	notre	aligned; uncertain
+4134	11	57	correspondance	aligned; uncertain
+4134	12	481	télégraph	aligned; uncertain
+4134	13	8793	ique	aligned; uncertain
+4134	14	11401	par la voie	aligned; uncertain
+4134	15	9002	actuelle	aligned; uncertain
+4134	16	2829	envoy	aligned; uncertain
+4134	17	11499	ons	aligned; uncertain
+4134	18	4855	la	aligned
+4134	19	8688	par	aligned; uncertain
+4134	20	6587	Pr	aligned
+4134	21	54	an	aligned; also after 'Nigra' below
+4134	22	7155	gins	aligned
+4134	23	10094	j'ai reçu	aligned; uncertain
+4134	24	484	tes	aligned; uncertain
+4134	25	4493	deux	aligned; uncertain
+4134	26	5013	dépêches	aligned
+4134	27	13094	Nigra	aligned
+4134	28	54	?	aligned; 54 = an in 'Pr-an-gins' twice here; here before 'n'ira'; uncertain
+4134	29	9301	n'ira	aligned; uncertain
+4134	30	7046	plus	aligned
+4134	31	7770	Paris	aligned
+4134	32	6818	dites-moi	aligned
+4134	33	975	comment	aligned; uncertain
+4134	34	7020	faire	aligned; uncertain
+4134	35	8951	pour	aligned
+4134	36	2830	envoyer	aligned
+4134	37	6988	?	aligned; not placed (t'?); uncertain
+4134	38	5918	argent	aligned
+4134	39	6933	je	aligned
+4134	40	10533	compte	aligned
+4134	41	4842	l'	aligned
+4134	42	2830	envoyer	aligned
+4134	43	6998	à	aligned; 6998 = par in 4123; uncertain
+4134	44	6587	Pr	aligned
+4134	45	54	an	aligned
+4134	46	7155	gins	aligned
+4134	47	6947	ou	aligned
+4134	48	446	directement	aligned
+4134	49	6925	par?	aligned; 6925 = Paris in 4123; uncertain
+4134	50	8800	une?	aligned; uncertain
+4134	51	2124	personne	aligned
+4134	52	2141	il	aligned
+4134	53	9712	faut	aligned; uncertain
+4134	54	5660	attendre	aligned
+4134	55	6985	les	aligned
+4134	56	2457	événements	aligned; uncertain
+4134	57	4428	alors	aligned
+4134	58	6922	on	aligned; uncertain
+4134	59	6074	saura	aligned; uncertain
+4134	60	4855	la	aligned
+4134	61	3630	marche	aligned; uncertain
+4134	62	7889	qu'il	aligned; uncertain
+4134	63	6951	faut	aligned; uncertain
+4134	64	11152	suivre	aligned; uncertain

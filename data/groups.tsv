@@ -15,7 +15,7 @@ frame	pos	code	value	note
 4062	14	3003	le
 4062	15	7376	dis
 4062	16	1483	à
-4062	17	5331	personne	5 written as long s
+4062	17	531	personne	written ʃ31: the long s is one digit; 531 = personne in 4069
 4062	18	7376	dis
 4062	19	7111	moi
 4062	20	8680	l'
@@ -374,3 +374,219 @@ frame	pos	code	value	note
 4068	67	6313	ressemble	
 4068	68	182	à	
 4068	69	9556	Ferrare	55 as long s
+4069	1	4064	je suis	
+4069	2	4545	sur un	
+4069	3	9449	vo	
+4069	4	362	l	
+4069	5	7475	can	
+4069	6	8419	il paraît	
+4069	7	9221	que	
+4069	8	5562	tout	
+4069	9	5063	va	
+4069	10	1272	éclater	
+4069	11	6331	ici	
+4069	12	4042	je n'ai pas	
+4069	13	319	pu	
+4069	14	6360	encore	
+4069	15	5688	faire	
+4069	16	2815	ministère	
+4069	17	8419	il paraît	
+4069	18	6011	que	
+4069	19	10087	Gal Cialdini	
+4069	20	2236	ne	
+4069	21	5922	veut	
+4069	22	8821	pas	
+4069	23	5155	pas même	
+4069	24	319	pu	label 'pu', not in the clear text
+4069	25	5688	faire	
+4069	26	321	publication	
+4069	27	384	demandé	
+4069	28	1750	par	
+4069	29	2766	Empereur	
+4069	30	1756	parce que	
+4069	31	531	personne	
+4069	32	2236	ne	
+4069	33	5922	veut	
+4069	34	3855	la	
+4069	35	3050	signe	
+4069	36	2867	et il	
+4069	37	2092	paraît	
+4069	38	7727	que ce	
+4069	39	7057	n'est pas	
+4069	40	1025	constitutionnel	
+4069	41	4433	que je	
+4069	42	8693	la	
+4069	43	3641	fasse	
+4069	44	7112	moi-même	
+4069	45	3860	les	
+4069	46	484	esprit	
+4069	47	506	étant	
+4069	48	6605	trop	
+4069	49	2441	furieux	
+4069	50	2300	on se	
+4069	51	8693	la	clear text 'on s'en prend'
+4069	52	4634	prend	
+4069	53	8356	directement	
+4069	54	7715	contre	
+4069	55	7111	moi	
+4069	56	3860	les	
+4069	57	1148	peuples	
+4069	58	7389	dise	
+4069	59	1099	nt	
+4069	60	4433	que je	
+4069	61	3860	les	
+4069	62	1570	ai	
+4069	63	573	joué	
+4069	64	7436	ils	
+4069	65	5921	veulent	
+4069	66	1099	nt	
+4069	67	5559	tous	
+4069	68	4006	ou	
+4069	69	7838	Rome	
+4069	70	4006	ou	
+4069	71	2748	guerre	
+4069	72	641	à la	
+4069	73	8585	France	
+4069	74	4418	à tout	
+4069	75	3173	prix	
+4069	76	7321	figure	
+4069	77	4472	toi	
+4069	78	2688	ma	
+4069	79	260	position	
+4069	80	4994	le seul	
+4069	81	9235	qui	
+4069	82	1315	soit	
+4069	83	2162	ferme	
+4069	84	6931	à son	
+4069	85	3114	porte	
+4069	86	3359	c'est	
+4069	87	6360	encore	
+4069	88	7111	moi	
+4069	89	479	espé	
+4069	90	8830	rons	
+4069	91	6339	je	
+4069	92	5906	verrai	
+4069	93	1314	sois	
+4069	94	5535	prudent	
+4069	95	6031	dans ce	
+4069	96	9236	que je vous	
+4069	97	7376	dis	
+4070	1	6967	opinion	
+4070	2	320	publique	
+4070	3	9221	que	
+4070	4	491	est	
+4070	5	6360	encore	
+4070	6	5763	très	
+4070	7	3320	exalté	
+4070	8	4541	surtout	
+4070	9	7715	contre	
+4070	10	3693	la?	circled with '+' and a label like 'Cavalini'; margin note '+ la 8693' (decoder's correction?)
+4070	11	6405	France	
+4070	12	4589	tu	
+4070	13	5905	verra	
+4070	14	6030	dans	
+4070	15	7745	nos	
+4070	16	3854	journaux	
+4070	17	663	des	
+4070	18	1003	articles	
+4070	19	6911	épouvant	
+4070	20	3817	ables	
+4070	21	8388	j'espère	
+4070	22	6293	qu'à l'	
+4070	23	1983	intérieur	
+4070	24	3356	ces	
+4070	25	1148	peuples	
+4070	26	2236	ne	
+4070	27	2170	feront	
+4070	28	8900	pas de	
+4070	29	4220	grande	
+4070	30	1814	folie	
+4070	31	10224	Ratazzi	
+4070	32	491	est	
+4070	33	5763	très	
+4070	34	3331	irrité	
+4070	35	2867	et il	
+4070	36	2236	ne	
+4070	37	5922	veut	
+4070	38	7426	plus rien	
+4070	39	5688	faire	
+4070	40	6783	de façon que	
+4070	41	4064	je suis	
+4070	42	6579	obligé de	
+4070	43	5688	faire	
+4070	44	5560	tous les	
+4070	45	4921	mét	
+4070	46	4058	iers	
+4070	47	8388	j'espère	
+4070	48	4439	que le	
+4070	49	10087	Gal Cialdini	
+4070	50	1445	aura	
+4070	51	2815	ministère	
+4070	52	2366	prêt	
+4070	53	3123	pour	
+4070	54	942	demain	
+4070	55	2815	ministère	
+4070	56	6818	qui ne	label rewritten
+4070	57	1860	représente	
+4070	58	5152	pas	
+4070	59	8693	la	
+4070	60	5893	réaction	
+4070	61	8575	et qui	
+4070	62	4224	marche	
+4070	63	1494	ra	
+4070	64	6036	dans le	
+4070	65	7027	sens	
+4070	66	2434	que j'ai	
+4070	67	5550	toujours	
+4070	68	6547	suivi	
+4070	69	189	il n'est pas	
+4070	70	5839	vrai	
+4070	71	4454	qu'il	
+4070	72	9498	y ait	
+4070	73	970	révolution	
+4070	74	182	à	
+4070	75	7838	Rome	
+4070	76	7926	Garibaldi	label 'Gal' struck through
+4070	77	2979	ens	
+4070	78	1834	sont	
+4070	79	1884	battus	
+4070	80	997	arrivé	
+4070	81	5801	s	
+4070	82	641	à la	
+4070	83	6770	frontière	
+4070	84	6379	je les	
+4070	85	3606	fais	
+4070	86	669	désarme	
+4070	87	482	r	
+4070	88	3478	j'ai fait	
+4070	89	2114	parti	
+4070	90	4110	pé	
+4070	91	234	poli	
+4070	92	3541	hier au soir	
+4070	93	7271	pour parler	
+4070	94	2766	Empereur	
+4070	95	7688	il	
+4070	96	6995	te	
+4070	97	1186	dira	
+4070	98	5562	tout	
+4070	99	9190	télégraphie	
+4070	100	7111	moi	
+4070	101	4836	à peine	
+4070	102	997	arrivé	
+4070	103	7489	car	
+4070	104	6374	je dois	
+4070	105	2677	lui	
+4070	106	9190	télégraphie	
+4070	107	4056	ier	
+4070	108	5204	tâche	
+4070	109	4806	savoir	
+4070	110	3027	si	
+4070	111	2766	Empereur	
+4070	112	491	est	
+4070	113	3331	irrité	
+4070	114	3123	pour	
+4070	115	8023	apparition	
+4070	116	7926	Gal Garibaldi	
+4070	117	7977	à	
+4070	118	7641	Florence	
+4070	119	8575	et qui	

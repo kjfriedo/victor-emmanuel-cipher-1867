@@ -30,6 +30,8 @@ def stem(v: str) -> str:
     """Rough stem used only to tell inflection variants from real conflicts."""
     import unicodedata
     v = norm(v)
+    if v.endswith("'"):
+        v = v[:-1]
     for art in ("l'", "le ", "la "):
         if v.startswith(art):
             v = v[len(art):]
@@ -38,6 +40,13 @@ def stem(v: str) -> str:
             v = v[: -len(art)]
     v = "".join(c for c in unicodedata.normalize("NFD", v) if unicodedata.category(c) != "Mn")
     return v.rstrip("s").rstrip("r").rstrip("e")
+
+
+def contained(vals):
+    """True if every label is a word-level part of the longest one (e.g. 'pas' / 'pas de')."""
+    vals = sorted(vals, key=len)
+    longest = vals[-1].replace("'", "' ").split()
+    return all(all(w in longest for w in v.replace("'", "' ").split()) for v in vals[:-1])
 
 
 def load_groups():
@@ -57,8 +66,8 @@ def build(rows):
         occ = by_code[code]
         values = collections.Counter(norm(r["value"]) for r in occ)
         uncertain = any("uncertain" in (r.get("note") or "") or r["value"].endswith("?") for r in occ)
-        if len(values) > 1 and len({stem(v) for v in values}) == 1:
-            status = "variant"  # same word, different inflection or article in the label
+        if len(values) > 1 and (len({stem(v) for v in values}) == 1 or contained(list(values))):
+            status = "variant"  # same word: other inflection, article, or a longer label
         elif len(values) > 1:
             status = "conflict"
         elif len(occ) > 1:

@@ -102,7 +102,7 @@ def build(rows):
 def homophones(dic):
     by_value = collections.defaultdict(list)
     for d in dic:
-        if d["status"] != "conflict":
+        if d["status"] != "conflict" and "?" not in d["value"]:
             by_value[d["value"]].append(d["code"])
     return {v: c for v, c in by_value.items() if len(c) > 1}
 

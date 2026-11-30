@@ -1617,3 +1617,59 @@ frame	pos	code	value	note
 4103	55	1777	car je	
 4103	56	6618	dois	
 4103	57	5591	entreprise	first pass; uncertain
+4105	1	4989	je	
+4105	2	4041	serai	
+4105	3	4171	Turin	
+4105	4	4096	un peu	
+4105	5	8492	avant	
+4105	6	11716	Pâ	
+4105	7	7912	que	first digit 7 or 1; uncertain
+4105	8	3640	et je	
+4105	9	356	y	
+4105	10	9318	reste	
+4105	11	8237	rai	
+4105	12	4348	encore	
+4105	13	4855	la	
+4105	14	9393	semaine	lower edge cut on the image; 9393 = résoudre in 4097; uncertain
+4105	15	5925	après	uncertain
+4106	1	11666	Vim	
+4106	2	2840	er	marked '='
+4106	3	9734	cat	marked '='
+4106	4	6100	i	marked '='
+4106	5	561	dis	
+4106	6	1396	moi	
+4106	7	829	ce que je dois	
+4106	8	3736	lui	
+4106	9	5298	répondre	
+4107	1	5169	je dois	
+4107	2	7792	partir	
+4107	3	440	ce	
+4107	4	7920	soir	
+4107	5	8951	pour	
+4107	6	10299	Rome	
+4107	7	1266	mais je	
+4107	8	6088	serai	
+4107	9	4171	Turin	
+4107	10	4313	dans la	
+4107	11	2576	première	
+4107	12	1550	moitié	
+4107	13	3609	du mois	
+4107	14	2807	prochain	
+4108	1	3249	réponse	
+4108	2	3107	comte	
+4108	3	11666	Vim	
+4108	4	2840	er	
+4108	5	9734	cat	
+4108	6	8739	i	label like 'e'; 6100 = i in 4106
+4108	7	9216	qui	
+4108	8	5578	dit	
+4108	9	6921	ne	
+4108	10	7048	pouvoir	
+4108	11	4037	le	label 'le'; clear text 'se'; 4037 = le in 4096
+4108	12	10597	trouver	
+4108	13	799	à	
+4108	14	4171	Turin	
+4108	15	7858	qu'après	
+4108	16	6917	le	
+4108	17	5270	dix-huit	
+4108	18	18	courant	

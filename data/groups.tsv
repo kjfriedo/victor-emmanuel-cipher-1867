@@ -2289,7 +2289,7 @@ frame	pos	code	value	note
 4123	56	3887	embarrasse	
 4123	57	4096	un peu	
 4123	58	1622	c'est que le	
-4123	59	12564	Billa Caracciolo?	label unclear; uncertain
+4123	59	12564	Bella Caracciolo	clear text on 4125: "le Bella Carriciolo"
 4123	60	186	n'a pas	
 4123	61	8218	accepté	
 4123	62	3213	aller	
@@ -2306,3 +2306,134 @@ frame	pos	code	value	note
 4123	73	10554	décidé	
 4123	74	6826	télégraphie	last digit cut at the page edge
 4123	75	8234	rai	
+4129	1	10182	j'ai	aligned
+4129	2	962	communiqué	aligned (no label on the copy)
+4129	3	10951	ta	aligned; 10957 = ta in 4103 and 4111
+4129	4	5013	dépêche	aligned
+4129	5	799	à	aligned
+4129	6	13060	Minghetti	aligned (no label on the copy)
+4129	7	13094	Nigra	aligned
+4129	8	9801	sera	aligned (no label on the copy)
+4129	9	4138	tout	aligned (no label on the copy)
+4129	10	9189	de suite	aligned; also 'de suite' at position 40 here; label 'décidé' in 4110
+4129	11	8182	rappelé	aligned
+4129	12	3798	en	aligned
+4129	13	10443	congé	aligned (no label on the copy)
+4129	14	8727	par rapport	aligned
+4129	15	800	à l'	aligned (no label on the copy)
+4129	16	8466	autre	aligned
+4129	17	2173	question	aligned
+4129	18	2130	il me	aligned
+4129	19	3580	répond	aligned (no label on the copy)
+4129	20	7890	qu'il est	aligned (no label on the copy)
+4129	21	4298	dans l'	aligned
+4129	22	2382	impossibilité	aligned (no label on the copy)
+4129	23	8986	pour le moment	aligned
+4129	24	7011	de	aligned
+4129	25	6597	pourvoir	aligned (no label on the copy)
+4129	26	6672	à ce que	aligned (no label on the copy)
+4129	27	10698	tu	aligned
+4129	28	6016	désires	aligned
+4129	29	6091	si	aligned
+4129	30	10698	tu	aligned
+4129	31	2674	veux	aligned (no label on the copy)
+4129	32	7630	que je	aligned
+4129	33	11169	tâche	aligned (no label on the copy)
+4129	34	10597	trouver	aligned
+4129	35	3661	manière	aligned
+4129	36	9179	de me	aligned (no label on the copy)
+4129	37	6917	le	aligned
+4129	38	2898	procurer	aligned (no label on the copy)
+4129	39	6887	télégraphie-moi	aligned
+4129	40	9189	de suite	aligned
+4129	41	6818	dis-moi	aligned (no label on the copy)
+4129	42	6091	si	aligned
+4129	43	10698	tu	aligned
+4129	44	6921	ne	aligned
+4129	45	221	crains	aligned; clear text 'crois', but 221 = crains in 4096
+4129	46	7809	pas que	aligned (no label on the copy)
+4129	47	9557	résultat	aligned (no label on the copy)
+4129	48	605	final	aligned (no label on the copy)
+4129	49	4094	soit	aligned
+4129	50	3613	douteux	aligned (no label on the copy)
+4131	1	4989	je	aligned
+4131	2	643	te	aligned
+4131	3	2830	envoie	aligned
+4131	4	744	ce que	aligned
+4131	5	10698	tu	aligned
+4131	6	1230	m'	aligned
+4131	7	5874	as	aligned (no label on the copy); uncertain
+4131	8	4884	demandé	aligned
+4131	9	8782	par l'entremise	aligned; uncertain
+4131	10	929	colonel?	aligned; 929 = comme in 4118: uncertain
+4131	11	2000	Na	aligned; uncertain
+4131	12	8739	si	aligned; 8739 = i in 4108
+4131	13	2362	qui est	aligned; uncertain
+4131	14	9666	chargé	aligned; uncertain
+4131	15	643	te	aligned
+4131	16	5068	le	aligned
+4131	17	3344	remettre	aligned
+4131	18	799	à	aligned
+4131	19	7770	Paris	aligned
+4131	20	10185	j'ai dû	aligned; uncertain
+4131	21	1558	faire	aligned
+4131	22	501	feu	aligned; uncertain
+4131	23	9182	de mon	aligned; uncertain
+4131	24	6740	bois	aligned; uncertain
+4131	25	7298	car	aligned; uncertain
+4131	26	1812	le ministère	aligned; uncertain
+4131	27	1332	?	not placed; uncertain
+4131	28	186	n'a pas	aligned
+4131	29	11299	voulu	aligned
+4131	30	8836	intervenir	aligned
+4131	31	8501	fais	aligned
+4131	32	3798	en	aligned
+4131	33	3661	manière	aligned
+4131	34	7912	que	aligned
+4131	35	2203	personne ne	aligned; uncertain
+4131	36	5068	le	aligned
+4131	37	10118	sache	aligned
+4132	1	11327	merci	
+4132	2	5120	des	
+4132	3	563	détails	
+4132	4	5359	continue	
+4132	5	3825	me	
+4132	6	689	tenir au courant	
+4132	7	859	ce qu'est?	decipherer queried this ('ce qu'est 839?' in the margin); 859 = ce qui in 4123
+4132	8	13002	Mac-Mahon	
+4132	9	8986	pour le moment	
+4132	10	13094	Nigra	
+4132	11	6921	ne	
+4132	12	5333	va	
+4132	13	7612	pas à	
+4132	14	7770	Paris	
+4132	15	7241	à peine	
+4132	16	6183	serai	
+4132	17	799	à	
+4132	18	10299	Rome	
+4132	19	4989	je	
+4132	20	7436	te	
+4132	21	1085	écri	
+4132	22	8237	rai	
+4132	23	2254	quelle	
+4132	24	4015	sera	
+4132	25	10076	sa	
+4132	26	6320	destination	
+4132	27	7094	dans	
+4132	28	18	courant	
+4132	29	7538	de ce	
+4132	30	6970	mois	decipherer first wrote 6976 'Florence', struck it
+4132	31	4989	je	
+4132	32	11146	tâcherai	
+4132	33	1558	faire	
+4132	34	744	ce que	
+4132	35	10698	tu	
+4132	36	6016	désires	decipherer first wrote 6017 'depuis le', struck it
+4132	37	1210	mais	
+4132	38	1396	moi	
+4132	39	8403	aussi	
+4132	40	3825	me	
+4132	41	10681	trouve	
+4132	42	2847	bien	decipherer first wrote 2487, struck it
+4132	43	3887	embarrassé	
+4132	44	13420	Victor Emmanuel	

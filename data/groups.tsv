@@ -2457,14 +2457,14 @@ frame	pos	code	value	note
 4134	18	4855	la	aligned
 4134	19	8688	par	aligned; uncertain
 4134	20	6587	Pr	aligned; confirmed by 4136
-4134	21	54	an	aligned; also after 'Nigra' below; confirmed by 4136
+4134	21	54	n	aligned; 54 = n: the decipherer on 4137 labels 6587 54 7155 as 'Pra / n / gins'; also 'Nigra n'ira' in 4134
 4134	22	7155	gins	aligned; confirmed by 4136
 4134	23	10094	j'ai reçu	aligned; uncertain
 4134	24	484	tes	aligned; uncertain
 4134	25	4493	deux	aligned; uncertain
 4134	26	5013	dépêches	aligned
 4134	27	13094	Nigra	aligned
-4134	28	54	?	aligned; 54 = an in 'Pr-an-gins' twice here; here before 'n'ira'; confirmed by 4136
+4134	28	54	n	aligned; 54 = n: the decipherer on 4137 labels 6587 54 7155 as 'Pra / n / gins'; also 'Nigra n'ira' in 4134
 4134	29	9301	n'ira	aligned; uncertain
 4134	30	7046	plus	aligned
 4134	31	7770	Paris	aligned
@@ -2481,7 +2481,7 @@ frame	pos	code	value	note
 4134	42	2830	envoyer	aligned
 4134	43	6998	à	aligned; 6998 = par in 4123; uncertain
 4134	44	6587	Pr	aligned; confirmed by 4136
-4134	45	54	an	aligned; confirmed by 4136
+4134	45	54	n	aligned; 54 = n: the decipherer on 4137 labels 6587 54 7155 as 'Pra / n / gins'; also 'Nigra n'ira' in 4134
 4134	46	7155	gins	aligned; confirmed by 4136
 4134	47	6947	ou	aligned
 4134	48	446	directement	aligned
@@ -2518,7 +2518,7 @@ frame	pos	code	value	note
 4136	15	8379	plus probable	aligned
 4136	16	2843	à	aligned
 4136	17	6587	Pr	aligned
-4136	18	54	an	aligned
+4136	18	54	n	aligned; 54 = n: the decipherer on 4137 labels 6587 54 7155 as 'Pra / n / gins'; also 'Nigra n'ira' in 4134
 4136	19	7155	gins	aligned
 4136	20	9463	je vous préviens	aligned
 4136	21	7858	qu'après	aligned
@@ -2544,3 +2544,131 @@ frame	pos	code	value	note
 4136	41	9318	reste	aligned
 4136	42	3630	marche	aligned
 4136	43	6751	bien	aligned
+4138	1	1426	mon?	aligned; uncertain
+4138	2	1432	ministère a?	aligned; uncertain
+4138	3	3474	reçu	aligned
+4138	4	12000	vives	aligned; uncertain
+4138	5	7033	et	aligned
+4138	6	3340	réitérées	aligned; uncertain
+4138	7	8822	instances	aligned; uncertain
+4138	8	3705	du	aligned
+4138	9	1573	Gouvernement français	aligned; also twice in 4139
+4138	10	8926	pour que	aligned; uncertain
+4138	11	13094	Nigra	aligned
+4138	12	7191	fût	aligned; uncertain
+4138	13	3350	renvoyé	aligned; also 'renvoie' below
+4138	14	7770	à Paris	aligned
+4138	15	11482	on dit	aligned; uncertain
+4138	16	6966	même que	aligned; uncertain
+4138	17	6091	si	aligned
+4138	18	13094	Nigra	aligned
+4138	19	1826	ne	aligned (1826 = ne in 4096)
+4138	20	9516	revient	aligned; uncertain
+4138	21	7795	pas	aligned
+4138	22	850	cela	aligned
+4138	23	6187	serait	aligned; uncertain
+4138	24	5361	considéré	aligned; uncertain
+4138	25	979	comme	aligned (979 = comme in 4136)
+4138	26	9001	un acte	aligned; uncertain
+4138	27	7011	de	aligned
+4138	28	3636	mauvais	aligned; uncertain
+4138	29	7016	vouloir	aligned; uncertain
+4138	30	9355	de l'Italie	aligned; uncertain
+4138	31	5276	envers	aligned; uncertain
+4138	32	6952	la France	aligned; uncertain
+4138	33	4909	je me suis	aligned; uncertain
+4138	34	8685	fait faire	aligned; uncertain
+4138	35	9658	un changement	aligned; uncertain
+4138	36	6820	de destination	aligned; 6320 = destination in 4132 and below; uncertain
+4138	37	7362	il sera	aligned; uncertain
+4138	38	2803	envoyé	aligned; uncertain
+4138	39	2105	Pétersbourg	aligned
+4138	40	6947	ou	aligned
+4138	41	5238	Constantinople	aligned; uncertain
+4138	42	12558	Barral	aligned
+4138	43	9301	ira	aligned (9301 = n'ira in 4134)
+4138	44	6925	à Paris	aligned
+4138	45	3769	en attendant	aligned; uncertain
+4138	46	4989	je	aligned
+4138	47	3350	renvoie	aligned
+4138	48	13094	Nigra	aligned
+4138	49	7770	à Paris	aligned
+4138	50	8951	pour	aligned
+4138	51	2066	quelque temps	aligned; uncertain
+4138	52	7944	pendant que	aligned; uncertain
+4138	53	1927	nous	aligned; uncertain
+4138	54	10684	trouverons	aligned; 10681 = trouve; uncertain
+4138	55	3661	manière	aligned
+4138	56	5614	d'arranger	aligned
+4138	57	4020	son	aligned; uncertain
+4138	58	8949	poste	aligned; uncertain
+4138	59	6497	bien entendu	aligned; uncertain
+4138	60	2141	qu'il	aligned
+4138	61	438	dira	aligned; uncertain
+4138	62	2833	avoir	aligned
+4138	63	8750	fait une	aligned; uncertain
+4138	64	4884	demande	aligned
+4138	65	7070	pour	aligned
+4138	66	8466	une autre	aligned
+4138	67	6320	destination	aligned
+4138	68	4620	et que	aligned; uncertain
+4138	69	10182	j'ai	aligned
+4138	70	3047	promis	aligned; uncertain
+4138	71	4855	de la	aligned
+4138	72	6938	lui	aligned; uncertain
+4138	73	6422	donner	aligned; uncertain
+4138	74	2141	il	aligned
+4138	75	4486	devra	aligned; uncertain
+4138	76	4348	encore	aligned
+4138	77	625	finir	aligned; uncertain
+4138	78	2070	quelques	aligned; uncertain
+4138	79	9054	affaires	aligned
+4138	80	2277	qui	aligned
+4138	81	8388	regardent	aligned; uncertain
+4138	82	1716	?	aligned; not placed; uncertain
+4138	83	6985	les	aligned
+4138	84	11512	ordres	aligned; uncertain
+4138	85	3312	religieux	aligned; uncertain
+4138	86	7664	qu'il a	aligned; uncertain
+4138	87	5116	déjà	aligned (5116 = déjà in 4103)
+4138	88	978	commencé	aligned; uncertain
+4138	89	799	à	aligned
+4138	90	10648	traiter	aligned; uncertain
+4138	91	8475	avec le	aligned
+4139	1	1573	Gouvernement français	aligned
+4139	2	4545	et qu'il?	aligned; uncertain
+4139	3	9712	faut	aligned
+4139	4	7889	qu'il	aligned
+4139	5	522	fin	aligned; uncertain
+4139	6	9254	isse	aligned; uncertain
+4139	7	2141	il	aligned
+4139	8	6614	doit	aligned; uncertain
+4139	9	11693	ensuite	aligned; uncertain
+4139	10	2766	prendre	aligned; uncertain
+4139	11	10463	congé	aligned; 10443 = congé in 4129; uncertain
+4139	12	3705	du	aligned
+4139	13	1573	gouvernement français	aligned
+4139	14	10182	j'ai	aligned
+4139	15	3187	éprouvé	aligned; uncertain
+4139	16	7023	des	aligned
+4139	17	4785	difficultés pour	aligned; uncertain
+4139	18	8459	avoir	aligned
+4139	19	876	ce que je	aligned; uncertain
+4139	20	6618	dois	aligned
+4139	21	7436	t'	aligned
+4139	22	2830	envoyer	aligned
+4139	23	1722	c'est	aligned
+4139	24	850	cela	aligned
+4139	25	1472	le motif	aligned; uncertain
+4139	26	6864	du	aligned
+4139	27	9313	retard	aligned
+4139	28	4989	je	aligned
+4139	29	643	te	aligned
+4139	30	4842	l'	aligned
+4139	31	5497	enverrai	aligned (as in 4136)
+4139	32	2080	immanquable	aligned; uncertain
+4139	33	11592	ment	aligned; uncertain
+4139	34	799	à	aligned
+4139	35	6587	Pra	aligned; labelled 'Pra' on 4137
+4139	36	54	n	labelled 'n' on 4137
+4139	37	7155	gins	labelled 'gins' on 4137

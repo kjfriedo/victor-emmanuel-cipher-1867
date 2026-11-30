@@ -1,5 +1,5 @@
 code	value	occurrences	frames	status
-182	à | a	9	4064:24,4068:68,4070:74,4072:36,4077:7,4077:79,4077:86,4078:29,4080:17	variant
+182	à | a	10	4064:24,4068:68,4070:74,4072:36,4077:7,4077:79,4077:86,4078:29,4080:17,4091:6	variant
 189	il n'est pas	1	4070:69	single
 190	il nous	1	4063:23	single
 191	il n'y a	2	4064:20,4066:34	confirmed
@@ -19,7 +19,7 @@ code	value	occurrences	frames	status
 323	publie | public	3	4078:101,4078:74,4081:67	variant
 326	puis	1	4066:65	single
 329	de l'	1	4072:45	single
-333	qu'elle	1	4062:22	single
+333	qu'elle	2	4062:22,4091:10	confirmed
 337	quelque chose	5	4066:91,4067:55,4072:41,4086:11,4089:60	confirmed
 351	questions | question	2	4078:94,4082:13	variant
 357	déjà	3	4071:34,4083:19,4089:21	confirmed
@@ -46,7 +46,7 @@ code	value	occurrences	frames	status
 504	et à	1	4087:27	single
 506	étant	1	4069:47	single
 507	état	1	4078:32	single
-522	t	3	4063:14,4087:8,4089:18	confirmed
+522	t	4	4063:14,4087:8,4089:18,4091:20	confirmed
 531	personne	3	4062:17,4069:31,4083:26	confirmed
 536	celle	1	4080:33	single
 555	ce que	2	4072:51,4089:13	confirmed+uncertain
@@ -74,11 +74,13 @@ code	value	occurrences	frames	status
 740	seul	1	4071:38	single
 792	ca	1	4067:40	single
 794	cabinet	1	4078:21	single
+807	priant	1	4091:24	single
 808	prie	5	4064:6,4077:49,4080:20,4080:3,4087:14	confirmed
 814	principalement	1	4080:31	single
 836	uns	1	4081:49	single
 842	voici	1	4077:1	single
 855	volontaires	1	4081:23	single
+871	termes	1	4091:9	single
 877	terrible | terribles	3	4065:31,4073:19,4084:12	variant
 878	territoire	2	4071:6,4081:27	confirmed
 882	tes	4	4068:3,4087:5,4087:51,4088:19	confirmed
@@ -93,8 +95,8 @@ code	value	occurrences	frames	status
 1011	as	1	4067:54	single
 1025	constitutionnel	2	4069:40,4077:19	confirmed
 1030	dans ce moment	1	4073:33	single
-1031	dans les	1	4072:43	single
-1034	de	11	4068:2,4068:63,4071:2,4072:20,4079:6,4080:22,4080:32,4081:53,4083:2,4087:4,4088:4	confirmed
+1031	dans les	2	4072:43,4091:8	confirmed
+1034	de	13	4068:2,4068:63,4071:2,4072:20,4079:6,4080:22,4080:32,4081:53,4083:2,4087:4,4088:4,4091:25,4091:34	confirmed
 1042	vi	1	4067:38	single
 1070	je vous	1	4077:48	single
 1081	nouveau	3	4068:23,4071:3,4072:28	confirmed
@@ -218,6 +220,9 @@ code	value	occurrences	frames	status
 2494	appris	1	4085:3	single
 2499	approuve	1	4087:49	single
 2504	après	1	4081:20	single
+2506	à présent	1	4091:18	single
+2512	conçue	1	4091:12	single
+2563	me	1	4091:43	single
 2573	conditions	1	4068:12	single
 2593	gouvernement	4	4077:17,4079:14,4081:5,4087:45	confirmed
 2604	a été	1	4079:2	single
@@ -264,7 +269,7 @@ code	value	occurrences	frames	status
 3110	réponse	1	4077:2	single
 3113	possible	2	4063:8,4065:42	confirmed
 3114	porte	1	4069:85	single
-3123	pour	10	4063:1,4065:43,4066:15,4068:21,4068:38,4070:114,4070:53,4078:90,4080:9,4087:34	confirmed
+3123	pour	11	4063:1,4065:43,4066:15,4068:21,4068:38,4070:114,4070:53,4078:90,4080:9,4087:34,4091:15	confirmed
 3131	pour ce qui regarde	1	4083:32	single
 3141	pour l'	1	4089:4	single
 3155	choses | chose	6	4065:13,4067:45,4073:47,4083:43,4085:12,4088:26	variant
@@ -302,9 +307,9 @@ code	value	occurrences	frames	status
 3541	hier au soir | hier soir	2	4070:92,4077:4	variant
 3554	honorable	1	4082:14	single
 3563	me	2	4088:17,4088:34	confirmed
-3606	fais	5	4063:6,4065:40,4070:85,4073:51,4077:33	confirmed
+3606	fais	6	4063:6,4065:40,4070:85,4073:51,4077:33,4091:44	confirmed
 3607	fait	7	4064:2,4066:14,4066:57,4071:18,4072:56,4073:26,4073:50	confirmed
-3609	faite | faites	4	4080:43,4083:13,4084:1,4086:18	variant
+3609	faite | faites	5	4080:43,4083:13,4084:1,4086:18,4091:5	variant
 3634	a envoyé	1	4068:56	single
 3641	fasse	2	4069:43,4086:10	confirmed
 3651	je vous prie de | je vous	3	4077:106,4077:66,4086:2	variant
@@ -338,6 +343,7 @@ code	value	occurrences	frames	status
 4033	mais	1	4078:19	single
 4034	mais je	2	4066:63,4071:26	confirmed
 4037	je ne puis	1	4078:39	single
+4040	maître	1	4091:33	single
 4042	je n'ai pas	1	4069:12	single
 4053	je n'y	1	4078:7	single
 4056	ier	1	4070:107	single
@@ -350,6 +356,7 @@ code	value	occurrences	frames	status
 4141	conseil	2	4082:2,4087:6	confirmed
 4143	conséquences	1	4065:32	single
 4158	aujourd'hui	1	4077:6	single
+4160	grand	1	4092:1	single
 4197	connaissance	1	4080:24	single
 4214	s'il	1	4068:55	single
 4220	grande	1	4070:29	single
@@ -369,7 +376,7 @@ code	value	occurrences	frames	status
 4429	attendre	2	4064:48,4077:67	confirmed+uncertain
 4433	que je	2	4069:41,4069:60	confirmed
 4434	que j'ai	1	4071:17	single
-4436	que | que l'	2	4063:29,4066:48	variant
+4436	que l' | que	3	4063:29,4066:48,4091:3	variant
 4437	que la	1	4065:12	single
 4439	que le	2	4064:39,4070:48	confirmed
 4445	quelle	2	4082:8,4087:28	confirmed
@@ -383,9 +390,9 @@ code	value	occurrences	frames	status
 4545	sur un	1	4069:2	single
 4547	sur votre	1	4078:13	single
 4551	susciter	1	4081:2	single
-4559	sait	1	4084:21	single
+4559	sait	2	4084:21,4091:14	confirmed
 4570	sans	1	4077:111	single
-4589	tu	11	4063:15,4066:89,4067:53,4070:12,4073:21,4077:10,4085:1,4086:6,4087:19,4088:16,4089:58	confirmed
+4589	tu	15	4063:15,4066:89,4067:53,4070:12,4073:21,4077:10,4085:1,4086:6,4087:19,4088:16,4089:58,4091:27,4091:30,4091:38,4091:42	confirmed
 4630	premièr	1	4077:35	single
 4634	prend	2	4066:23,4069:52	confirmed
 4636	prendre	5	4066:41,4066:82,4077:115,4077:51,4080:23	confirmed
@@ -440,17 +447,19 @@ code	value	occurrences	frames	status
 5380	se	2	4077:38,4077:42	confirmed+uncertain
 5388	seconde	1	4077:73	single
 5406	court	1	4078:36	single
-5471	plaisir	1	4064:4	single
+5471	plaisir	2	4064:4,4092:2	confirmed
 5478	ple	1	4081:12	single
 5480	pleinement	1	4087:50	single
 5487	invariable	1	4064:19	single
 5488	invasion	1	4078:66	single
+5496	invitation	1	4091:4	single
+5497	invite	1	4091:21	single
 5499	inutile	1	4065:19	single
 5517	raison	1	4081:47	single
 5535	prudent	1	4069:94	single
-5550	toujours	3	4066:56,4070:67,4072:49	confirmed
+5550	toujours	5	4066:56,4070:67,4072:49,4091:32,4091:45	confirmed
 5559	tous	3	4068:11,4069:67,4077:76	confirmed
-5560	tous les	3	4066:11,4070:44,4078:88	confirmed
+5560	tous les	4	4066:11,4070:44,4078:88,4091:16	confirmed
 5562	tout	4	4069:8,4070:98,4071:29,4073:36	confirmed
 5569	tout	1	4066:58	single
 5602	influence	1	4086:3	single
@@ -462,21 +471,23 @@ code	value	occurrences	frames	status
 5688	faire	8	4065:27,4069:15,4069:25,4070:39,4070:43,4071:14,4071:30,4089:12	confirmed
 5693	dimanche	1	4080:36	single
 5695	mardi	1	4073:5	single
-5713	deux	3	4065:38,4078:54,4082:17	confirmed
+5713	deux	4	4065:38,4078:54,4082:17,4091:17	confirmed
 5714	trois	1	4073:46	single
 5731	tandis qu'on	1	4084:19	single
 5763	très	2	4070:33,4070:6	confirmed
 5776	triomphe	1	4078:60	single
-5801	s | es	2	4070:81,4089:40	variant
+5801	es | s	3	4070:81,4089:40,4091:31	variant
 5821	et que	1	4083:25	single+uncertain
 5839	vrai	1	4070:70	single
 5844	et les	1	4065:30	single
 5848	et lui	1	4064:11	single
 5855	et ne	2	4062:13,4081:65	confirmed
+5863	était	1	4091:11	single
 5864	et on	1	4071:31	single
 5893	réaction	1	4070:60	single
 5905	verra	1	4070:13	single
 5906	verrai	1	4069:92	single
+5917	veux	1	4091:39	single
 5921	veulent	1	4069:65	single
 5922	veut	4	4065:3,4069:21,4069:33,4070:37	confirmed
 5942	da	1	4066:53	single
@@ -499,6 +510,7 @@ code	value	occurrences	frames	status
 6218	crois	2	4063:27,4087:20	confirmed
 6220	croit	1	4078:105	single
 6224	croy	1	4088:30	single
+6230	croyais	1	4091:2	single
 6241	même	2	4078:35,4081:9	confirmed
 6248	mena	2	4077:84,4080:15	confirmed
 6253	ment	4	4077:32,4077:45,4082:15,4089:9	confirmed
@@ -514,7 +526,7 @@ code	value	occurrences	frames	status
 6323	reste	1	4087:47	single
 6331	ici	5	4064:37,4069:11,4072:48,4073:34,4085:13	confirmed
 6334	idées	4	4072:44,4087:52,4088:20,4089:38	confirmed
-6338	je	2	4088:1,4089:17	confirmed+uncertain
+6338	je	3	4088:1,4089:17,4091:19	confirmed+uncertain
 6339	je	9	4068:34,4069:91,4078:1,4078:86,4080:1,4083:36,4087:1,4087:12,4088:29	confirmed
 6341	je crains que	1	4077:36	single
 6349	en	3	4065:17,4073:29,4083:14	confirmed
@@ -577,7 +589,7 @@ code	value	occurrences	frames	status
 6931	à son	3	4064:16,4069:84,4079:13	confirmed
 6939	je	1	4066:78	single+uncertain
 6967	opinion	1	4070:1	single
-6995	te	9	4064:5,4068:35,4070:96,4080:2,4083:37,4087:13,4087:2,4088:10,4088:2	confirmed
+6995	te	10	4064:5,4068:35,4070:96,4080:2,4083:37,4087:13,4087:2,4088:10,4088:2,4091:23	confirmed
 7023	s'en	1	4066:50	single
 7027	sens	2	4062:8,4070:65	confirmed
 7036	sentiments | sentiment	2	4064:15,4066:72	variant
@@ -609,6 +621,8 @@ code	value	occurrences	frames	status
 7321	figure	2	4069:76,4084:15	confirmed
 7330	»	1	4082:19	single
 7340	fixé	1	4067:35	single
+7355	venant	1	4091:41	single
+7363	venir	2	4091:26,4091:35	confirmed
 7376	dis	8	4062:15,4062:18,4066:86,4067:50,4069:97,4072:30,4072:7,4074:1	confirmed
 7384	discours	2	4089:31,4089:44	confirmed
 7389	dise	1	4069:58	single
@@ -630,6 +644,7 @@ code	value	occurrences	frames	status
 7641	florence	1	4070:118	single
 7648	content	1	4068:52	single
 7688	il	3	4066:22,4070:95,4073:9	confirmed
+7697	quand	1	4091:37	single
 7711	continuent | continue	2	4078:27,4081:54	variant
 7715	contre	5	4069:54,4070:9,4078:51,4078:69,4081:4	confirmed
 7727	que ce	2	4069:38,4077:16	confirmed
@@ -667,12 +682,13 @@ code	value	occurrences	frames	status
 8257	de ne pas	1	4080:44	single
 8266	de nouveau	1	4072:42	single
 8277	dépêche chiffrée	1	4072:35	single
+8278	formellement	1	4091:22	single
 8287	français	1	4087:26	single
 8317	développement	1	4066:26	single
 8348	j'	2	4087:48,4089:14	confirmed
 8351	dirai	1	4083:38	single
 8356	directement	1	4069:53	single
-8367	je	1	4080:19	single
+8367	je	2	4080:19,4091:1	confirmed
 8368	je crois	2	4071:9,4089:34	confirmed
 8380	j'en	1	4066:6	single
 8388	j'espère	4	4064:38,4070:21,4070:47,4072:4	confirmed
@@ -690,6 +706,7 @@ code	value	occurrences	frames	status
 8587	est	1	4067:34	single
 8590	insu	1	4084:5	single
 8596	et	2	4065:46,4087:40	confirmed
+8606	et qu'on	1	4091:40	single
 8637	italie | itali	3	4065:29,4078:52,4087:39	variant
 8680	l'	4	4062:20,4065:22,4078:31,4079:10	confirmed
 8693	la	3	4069:42,4069:51,4070:59	confirmed
@@ -714,10 +731,11 @@ code	value	occurrences	frames	status
 9131	reconnaissant	2	4087:11,4088:12	confirmed
 9138	surgi	1	4065:35	single
 9139	produit	1	4062:24	single
+9142	chez moi	1	4091:36	single
 9190	télégraphie	3	4065:47,4070:106,4070:99	confirmed
 9193	télégraphique	1	4089:25	single
 9221	que	9	4063:18,4064:13,4068:37,4069:7,4070:3,4082:1,4083:9,4087:21,4088:15	confirmed
-9225	que	3	4063:20,4088:27,4089:57	confirmed
+9225	que	4	4063:20,4088:27,4089:57,4091:29	confirmed
 9231	que	1	4083:39	single+uncertain
 9235	qui	5	4069:81,4077:58,4077:92,4078:95,4083:44	confirmed
 9236	que je vous	1	4069:96	single
@@ -727,7 +745,8 @@ code	value	occurrences	frames	status
 9273	nt	1	4083:46	single
 9289	vient de	1	4067:9	single
 9349	un	1	4066:83	single
-9359	sais	3	4063:16,4066:7,4066:90	confirmed
+9354	suffi	1	4091:13	single
+9359	sais	4	4063:16,4066:7,4066:90,4091:28	confirmed
 9393	ti	1	4066:85	single+uncertain
 9397	sauras	1	4089:59	single
 9402	temps	1	4083:15	single+uncertain
@@ -736,6 +755,7 @@ code	value	occurrences	frames	status
 9489	vu les	1	4067:15	single
 9498	y ait	1	4070:72	single
 9556	ferrare	1	4068:69	single
+9888	princesse clotilde	1	4091:7	single
 10063	gal lamarmora	3	4080:10,4080:21,4085:5	confirmed
 10087	gal cialdini | cialdini	5	4068:20,4069:19,4070:49,4077:100,4077:74	variant
 10221	nigra | chr nigra	7	4062:2,4063:5,4064:27,4067:36,4080:29,4080:8,4085:8	variant

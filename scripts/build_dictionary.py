@@ -107,13 +107,28 @@ def homophones(dic):
     return {v: c for v, c in by_value.items() if len(c) > 1}
 
 
+def load_keys():
+    """frame -> key letter, from telegrams.tsv (A = 1867-1868, B = 1870-1873)."""
+    with open(DATA / "telegrams.tsv", encoding="utf-8") as f:
+        return {r["frame"]: (r.get("key") or "").strip() for r in csv.DictReader(f, delimiter="\t")}
+
+
 def main():
-    rows = load_groups()
+    keys = load_keys()
+    allrows = load_groups()
+    for key in sorted({k for k in keys.values() if k}):
+        rows = [r for r in allrows if keys.get(r["frame"]) == key]
+        report(key, rows)
+    return 0
+
+
+def report(key, rows):
     dic = build(rows)
-    with open(DATA / "dictionary.tsv", "w", encoding="utf-8", newline="") as f:
+    with open(DATA / f"dictionary_{key}.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, ["code", "value", "occurrences", "frames", "status"], delimiter="\t")
         w.writeheader()
         w.writerows(dic)
+    print(f"=== key {key} ===")
     frames = sorted({r["frame"] for r in rows})
     st = collections.Counter(d["status"].split("+")[0] for d in dic)
     print(f"telegrams: {len(frames)}   groups: {len(rows)}   distinct codes: {len(dic)}")
@@ -127,7 +142,7 @@ def main():
     print("\nhomophones (several codes, same value):")
     for v, c in sorted(homophones(dic).items()):
         print(f"  {v}: {', '.join(map(str, c))}")
-    return 0
+    print()
 
 
 if __name__ == "__main__":

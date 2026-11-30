@@ -2713,11 +2713,11 @@ frame	pos	code	value	note
 4140	39	8906	pour être	
 4140	40	9653	changé	
 4142	1	11327	merci	11327 = merci in 4132
-4142	2	2952	?	not in the clear text
-4142	3	3344	?	not in the clear text; 3344 = remettre in 4131 (aligned): uncertain
-4142	4	4939	?	not in the clear text
-4142	5	10832	suivante?	10832 = suivante in 4111 and 4116; not in the clear text
-4142	6	12635	?	not in the clear text
+4142	2	2952	je vous prie	cover note, by comparison with 4147/4151 (9416 = je vous prie): homophone?; uncertain
+4142	3	3344	transmettre	cover note
+4142	4	4939	dépêche chiffrée	cover note; order fixed by the clear cover note on 4152
+4142	5	10832	suivante	cover note; order fixed by the clear cover note on 4152 ('remettre suivante dépêche chiffrée')
+4142	6	12635	au Prince Napoléon?	cover note; uncertain
 4142	7	9466	je vous	bracketed on the tape; the decipherer struck 'je vous salue'
 4142	8	6055	salue?	bracketed on the tape; uncertain
 4142	9	5770	suis	aligned; uncertain
@@ -2800,8 +2800,8 @@ frame	pos	code	value	note
 4143	31	239	crois	
 4147	1	9416	je vous prie	aligned
 4147	2	3344	transmettre	aligned; also in 4142 (3344 = remettre aligned in 4131)
-4147	3	10832	dépêche chiffrée?	aligned; order with 4939 swapped in 4142; 10832 = suivante in 4111, 4116; uncertain
-4147	4	4939	suivante?	aligned; uncertain
+4147	3	10832	suivante	cover note; order fixed by the clear cover note on 4152 ('remettre suivante dépêche chiffrée')
+4147	4	4939	dépêche chiffrée	cover note; order fixed by the clear cover note on 4152
 4147	5	799	à	aligned
 4147	6	1294	ma	aligned; uncertain
 4147	7	506	fi	aligned; uncertain
@@ -2896,8 +2896,8 @@ frame	pos	code	value	note
 4149	3	4536	et vous	cover note, aligned
 4149	4	2979	prie de	cover note, aligned; 2979 = prie de in the decipherer's margin note on 4103
 4149	5	3344	remettre	cover note, aligned
-4149	6	10832	la dépêche?	cover note, aligned; with 4939 = 'la dépêche suivante'; uncertain which is which
-4149	7	4939	suivante?	cover note, aligned; uncertain
+4149	6	10832	suivante	cover note; order fixed by the clear cover note on 4152 ('remettre suivante dépêche chiffrée')
+4149	7	4939	dépêche chiffrée	cover note; order fixed by the clear cover note on 4152
 4149	8	317	au	cover note, aligned (317 = au in key C)
 4149	9	12739	Prince Napoléon	cover note, aligned; 13086 = Prince Napoléon in 4111
 4149	10	11327	merci	
@@ -2915,8 +2915,8 @@ frame	pos	code	value	note
 4149	22	8237	rai	
 4151	1	9416	je vous prie	cover note
 4151	2	3344	transmettre	cover note
-4151	3	10832	la dépêche?	cover note; uncertain
-4151	4	4939	suivante?	cover note; uncertain
+4151	3	10832	suivante	cover note; order fixed by the clear cover note on 4152 ('remettre suivante dépêche chiffrée')
+4151	4	4939	dépêche chiffrée	cover note; order fixed by the clear cover note on 4152
 4151	5	1780	au	cover note; 317 = au in 4149
 4151	6	12739	Prince Napoléon	cover note
 4151	7	9466	je vous	cover note

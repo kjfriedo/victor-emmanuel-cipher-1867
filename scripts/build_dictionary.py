@@ -37,7 +37,7 @@ def stem(v: str) -> str:
         if v.endswith(art):
             v = v[: -len(art)]
     v = "".join(c for c in unicodedata.normalize("NFD", v) if unicodedata.category(c) != "Mn")
-    return v.rstrip("s").rstrip("e")
+    return v.rstrip("s").rstrip("r").rstrip("e")
 
 
 def load_groups():

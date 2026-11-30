@@ -1,106 +1,156 @@
 code	value	occurrences	frames	status
-182	à	1	4064:24	single
+182	à	2	4064:24,4068:68	confirmed
 190	il nous	1	4063:23	single
 191	il n'y a	2	4064:20,4066:34	confirmed
+260	position	1	4067:2	single
 262	e	1	4065:16	single
+285	accepte | accepté	2	4068:10,4068:18	variant
 299	fortement	1	4066:75	single
 308	foule	1	4066:67	single
 326	puis	1	4066:65	single
 333	qu'elle	1	4062:22	single
+337	quelque chose	2	4066:91,4067:55	confirmed
 359	de l'	1	4066:4	single
 362	l'	1	4066:18	single
-482	r	8	4063:3,4064:26,4064:9,4065:36,4065:45,4066:33,4066:39,4066:68	confirmed
-491	est	2	4063:24,4065:14	confirmed
+421	de nous	1	4068:32	single
+473	avoir	1	4068:27	single
+482	r	10	4063:3,4064:26,4064:9,4065:36,4065:45,4066:33,4066:39,4066:68,4067:12,4067:49	confirmed
+491	est	4	4063:24,4065:14,4067:3,4068:51	confirmed
 502	s	1	4063:28	single
-503	et	1	4064:44	single
+503	et	2	4064:44,4067:37	confirmed
 522	t	1	4063:14	single
 579	jours	1	4064:36	single
+663	des	1	4067:44	single
 689	désormais	1	4066:31	single
+709	à l'	1	4068:8	single
 723	serais	1	4066:79	single
 735	ses	1	4065:6	single
+792	ca	1	4067:40	single
 808	prie	1	4064:6	single
 877	terribles	1	4065:31	single
+882	tes	1	4068:3	single
 926	de le	2	4062:26,4064:32	confirmed
+941	de ma	1	4068:53	single
 942	demain	1	4066:77	single
-993	arrête | quelque chose	2	4066:16,4066:91	conflict
+993	arrête	1	4066:16	single
 994	arrête	1	4066:32	single
+997	arrive	1	4067:18	single
+1011	as	1	4067:54	single
+1034	de	2	4068:2,4068:63	confirmed
+1042	vi	1	4067:38	single
+1081	nouveau	1	4068:23	single
+1084	nouvelle	1	4067:16	single
+1099	nt	1	4067:19	single
 1165	difficulté	1	4064:23	single
 1187	dire	2	4064:12,4065:21	confirmed
+1280	écris	1	4068:47	single
+1281	écrit	1	4068:6	single
 1284	national	2	4066:21,4066:73	confirmed
 1311	nations	1	4065:39	single
 1369	t	1	4066:54	single
 1384	pourtant	1	4064:30	single
 1445	aura	1	4062:23	single
 1458	aussi bien	1	4063:17	single
+1468	démission	2	4067:14,4068:16	confirmed
 1481	d'en	1	4064:7	single
 1483	à	1	4062:16	single
+1550	donne | donné	2	4067:11,4068:15	variant
 1562	agréable	1	4066:62	single
 1657	long	1	4062:5	single
 1658	longtemps	1	4063:22	single
+1681	civile	1	4068:29	single
 1708	hostile	1	4063:25	single
-1725	j'ai	2	4064:29,4066:55	confirmed
-1834	sont	1	4064:18	single
-1902	besoin	1	4064:31	single
+1725	j'ai	4	4064:29,4066:55,4067:22,4068:5	confirmed
+1771	sa	1	4067:13	single
+1834	sont	2	4064:18,4067:28	confirmed
+1902	besoin	2	4064:31,4067:23	confirmed
 1905	bien	2	4064:3,4066:47	confirmed
+1949	laissé	1	4068:44	single
 1992	intervenir	1	4065:4	single
+2022	propos	2	4067:42,4067:57	confirmed
 2047	prononcé	1	4066:76	single
 2095	par rapport	1	4066:1	single
 2099	par	1	4066:84	single
+2127	ti	1	4067:41	single
+2150	tirer d'affaire	1	4068:33	single
 2157	fera	1	4064:46	single
 2236	ne	2	4063:31,4066:64	confirmed
 2259	d'avance	1	4066:44	single
 2260	au contraire	1	4066:24	single
 2262	aucune	2	4064:22,4066:28	confirmed
 2266	avec	1	4065:5	single
+2384	préviens	1	4068:36	single
 2434	que j'ai	1	4062:3	single
+2573	conditions	1	4068:12	single
 2610	affaire	1	4063:4	single
-2649	dit	1	4065:11	single
+2649	dit	2	4065:11,4068:62	confirmed
+2690	du	1	4067:32	single
+2708	embarqué	1	4067:29	single
+2748	guerre	1	4068:28	single
 2765	empêche	1	4065:44	single
-2766	empereur | l'empereur	6	4062:7,4063:30,4064:10,4065:2,4066:49,4066:5	variant
+2766	empereur | l'empereur	8	4062:7,4063:30,4064:10,4065:2,4066:49,4066:5,4068:50,4068:9	variant
 2806	savoir	1	4062:27	single
+2815	ministère	3	4067:8,4068:13,4068:24	confirmed
+2844	et ce	1	4068:60	single
 2866	et je	1	4063:26	single
 2873	peuvent	1	4065:34	single
 2888	pieds	1	4066:70	single
-3003	le	2	4062:14,4066:42	confirmed
-3027	si	2	4066:74,4066:88	confirmed
+2990	ent	1	4067:43	single
+3003	le	3	4062:14,4066:42,4067:7	confirmed
+3027	si	4	4066:74,4066:88,4067:52,4068:49	confirmed
+3058	de	2	4067:20,4068:40	confirmed
 3090	envoye	1	4064:25	single
 3113	possible	2	4063:8,4065:42	confirmed
-3123	pour	2	4063:1,4065:43	confirmed
-3129	pour	1	4066:15	single
-3155	chose	1	4065:13	single
+3123	pour	5	4063:1,4065:43,4066:15,4068:21,4068:38	confirmed
+3155	chose | choses	2	4065:13,4067:45	variant
 3160	conseille	1	4062:1	single
+3211	allons	1	4068:26	single
+3212	impossibles	1	4067:46	single
+3229	in	1	4067:4	single
 3359	c'est	1	4065:18	single
 3413	an	1	4066:20	single
 3442	depuis	1	4063:21	single
 3485	ce que j'ai pu	1	4066:59	single
 3606	fais	2	4063:6,4065:40	confirmed
 3607	fait	3	4064:2,4066:14,4066:57	confirmed
+3634	a envoyé	1	4068:56	single
+3699	ceci	1	4068:66	single
 3705	cela	1	4063:34	single
-3843	dépêche	2	4062:12,4062:6	confirmed
+3800	nommé	1	4068:19	single
+3815	able	1	4067:6	single
+3822	la	1	4067:1	single
+3839	départ	1	4067:33	single
+3843	dépêche | dépêches	5	4062:12,4062:6,4068:4,4068:54,4068:7	variant
+3865	don?	1	4067:10	single+uncertain
 3910	désire	1	4063:32	single
+3952	comble	1	4068:39	single
 4034	mais je	1	4066:63	single
 4134	congé	1	4064:40	single
 4143	conséquences	1	4065:32	single
+4214	s'il	1	4068:55	single
+4259	si les	1	4067:26	single
 4293	per	1	4066:51	single
 4318	occupation	1	4062:10	single
+4414	qu'il	1	4068:61	single
 4429	attendre	1	4064:48	single
 4436	que | que l'	2	4063:29,4066:48	variant
 4437	que la	1	4065:12	single
 4439	que le	1	4064:39	single
 4472	toi	1	4066:9	single
 4484	ton	2	4063:7,4065:41	confirmed
-4589	tu	2	4063:15,4066:89	confirmed
+4589	tu	3	4063:15,4066:89,4067:53	confirmed
 4634	prend	1	4066:23	single
 4636	prendre	2	4066:41,4066:82	confirmed
 4655	voudrais	1	4066:46	single
 4705	traité de paris	1	4065:25	single
+4806	savoir	1	4067:25	single
 4879	on m'assure que	1	4065:1	single
 4913	mes	1	4064:14	single
 4961	sua	1	4066:52	single
 5063	va	1	4065:26	single
 5104	décidé	1	4065:15	single
 5152	pas	1	4063:33	single
-5204	tâche	1	4062:25	single
+5204	tâche	2	4062:25,4068:30	confirmed
 5216	ar	1	4064:43	single
 5226	moyen	1	4066:36	single
 5233	are	1	4063:13	single
@@ -112,6 +162,7 @@ code	value	occurrences	frames	status
 5487	invariable	1	4064:19	single
 5499	inutile	1	4065:19	single
 5550	toujours	1	4066:56	single
+5559	tous	1	4068:11	single
 5560	tous les	1	4066:11	single
 5569	tout	1	4066:58	single
 5624	effet	1	4062:21	single
@@ -125,15 +176,21 @@ code	value	occurrences	frames	status
 5942	da	1	4066:53	single
 6011	que	1	4065:24	single
 6012	quelques	1	4064:35	single
+6170	rons	1	4068:31	single
 6218	crois	1	4063:27	single
+6260	mer	1	4067:39	single
+6261	merci	1	4068:1	single
 6292	qu'	1	4066:27	single
+6313	ressemble	1	4068:67	single
 6331	ici	1	4064:37	single
+6339	je	1	4068:34	single
 6349	en	1	4065:17	single
 6360	encore	1	4064:34	single
 6398	je	1	4066:45	single
 6448	autant que	1	4066:8	single
 6461	aux	2	4066:2,4066:69	confirmed
-6611	troupes	1	4065:7	single
+6522	exécute	1	4067:48	single
+6611	troupes	3	4065:7,4067:27,4068:59	confirmed
 6637	en	1	4065:28	single
 6643	paris	1	4064:28	single
 6669	un	1	4066:71	single
@@ -142,56 +199,77 @@ code	value	occurrences	frames	status
 6702	égard	1	4064:17	single
 6711	él	1	4066:19	single
 6749	force | forcé	2	4066:29,4066:80	variant
+6753	former	1	4068:22	single
 6812	qui m'a	1	4064:1	single
 6849	être	1	4066:61	single
-6925	r?	1	4066:17	single+uncertain
+6857	et si	1	4067:30	single
+6863	évader | évadé	2	4068:45,4068:65	variant
+6925	er	2	4066:17,4067:58	confirmed
+6929	à ses	1	4068:58	single
 6931	à son	1	4064:16	single
 6939	je	1	4066:78	single+uncertain
-6995	te	1	4064:5	single
+6995	te	2	4064:5,4068:35	confirmed
 7023	s'en	1	4066:50	single
 7027	sens	1	4062:8	single
 7036	sentiments | sentiment	2	4064:15,4066:72	variant
 7052	ne peut	1	4066:30	single
 7055	ne se	1	4064:45	single
-7111	moi	4	4062:19,4063:19,4065:48,4066:87	confirmed
+7111	moi	6	4062:19,4063:19,4065:48,4066:87,4067:51,4068:48	confirmed
+7157	moment	1	4067:31	single
+7220	bonheur	1	4068:41	single
 7257	pour le	1	4066:37	single
 7259	pour les	1	4065:37	single
 7262	pour lui	1	4066:60	single
 7280	pour qu'on	1	4063:9	single
-7376	dis	3	4062:15,4062:18,4066:86	confirmed
+7340	fixé	1	4067:35	single
+7376	dis	4	4062:15,4062:18,4066:86,4067:50	confirmed
 7417	plus	1	4064:21	single
+7592	ten	1	4067:5	single
 7607	tenir	1	4064:33	single
+7648	content	1	4068:52	single
 7688	il	1	4066:22	single
-7761	nous	1	4063:10	single
+7761	nous	2	4063:10,4068:25	confirmed
 7799	change | que de	2	4063:11,4066:40	conflict
+7831	paris	1	4067:21	single
 7838	rome	1	4065:9	single
 7914	remercie	1	4064:8	single
-7977	à	1	4065:8	single
+7926	garibaldi	2	4068:46,4068:64	confirmed
+7956	a	1	4068:14	single
+7977	à | a	2	4065:8,4068:43	variant
+7986	à	1	4067:47	single
+8008	à me	1	4067:56	single
 8100	brûle	1	4062:11	single
-8165	de	2	4064:41,4066:81	confirmed
+8165	de	3	4064:41,4066:81,4067:24	confirmed
 8192	d'autre	1	4066:35	single
 8193	de	1	4065:20	single
 8317	développement	1	4066:26	single
 8380	j'en	1	4066:6	single
 8388	j'espère	1	4064:38	single
+8395	je l'ai	1	4068:17	single
 8490	intentions	1	4066:3	single
 8528	un	1	4066:25	single
 8573	envoyé	1	4062:4	single
+8587	est	1	4067:34	single
 8596	et	1	4065:46	single
 8637	itali	1	4065:29	single
 8680	l'	2	4062:20,4065:22	confirmed
 8821	pas	2	4064:47,4066:66	confirmed
 8835	maîtrise	1	4066:38	single
-8861	on me	1	4065:10	single
+8861	on me	2	4065:10,4068:42	confirmed
+8888	ordre	1	4068:57	single
 8900	pas	1	4066:43	single
 9092	qu'on	1	4066:13	single
 9138	surgi	1	4065:35	single
 9139	produit	1	4062:24	single
 9190	télégraphie	1	4065:47	single
-9221	que	2	4063:18,4064:13	confirmed
+9221	que	3	4063:18,4064:13,4068:37	confirmed
 9225	que	1	4063:20	single
-9257	qui	1	4065:33	single
+9257	qui	2	4065:33,4067:17	confirmed
+9289	vient de	1	4067:9	single
 9349	un	1	4066:83	single
 9359	sais	3	4063:16,4066:7,4066:90	confirmed
 9393	ti	1	4066:85	single+uncertain
-10221	nigra	3	4062:2,4063:5,4064:27	confirmed
+9489	vu les	1	4067:15	single
+9556	ferrare	1	4068:69	single
+10087	gal cialdini	1	4068:20	single
+10221	nigra	4	4062:2,4063:5,4064:27,4067:36	confirmed

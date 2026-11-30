@@ -6,7 +6,7 @@ frame	pos	code	value	note
 4062	5	1657	long
 4062	6	3843	dépêche
 4062	7	2766	empereur
-4062	8	7027	sens	clear copy below reads "sur"
+4062	8	7027	sens	"clear copy below reads ""sur"""
 4062	9	5328	double	5 written as long s
 4062	10	4318	occupation
 4062	11	8100	brûle	first digit 8?
@@ -156,94 +156,221 @@ frame	pos	code	value	note
 4065	46	8596	et	5 as long s
 4065	47	9190	télégraphie	
 4065	48	7111	moi	
-4066	1	2095	par rapport	last digit long s = 5
+4066	1	2095	par rapport	last digit long s = 5; 3/9 ambiguous in this hand
 4066	2	6461	aux	
-4066	3	8490	intentions	
-4066	4	359	de l'	middle digit long s = 5
+4066	3	8490	intentions	3/9 ambiguous in this hand
+4066	4	359	de l'	middle digit long s = 5; 3/9 ambiguous in this hand
 4066	5	2766	Empereur	
-4066	6	8380	j'en	interlinear label unclear ('je ne me'?), clear text 'j'en'
-4066	7	9359	sais	third digit long s = 5
+4066	6	8380	j'en	interlinear label unclear ('je ne me'?), clear text 'j'en'; 3/9 ambiguous in this hand
+4066	7	9359	sais	third digit long s = 5; 3/9 ambiguous in this hand
 4066	8	6448	autant que	
 4066	9	4472	toi	
-4066	10	6692	malgré	
+4066	10	6692	malgré	3/9 ambiguous in this hand
 4066	11	5560	tous les	5 as long s
 4066	12	5267	efforts	5 as long s
-4066	13	9092	qu'on	
-4066	14	3607	fait	
-4066	15	3129	pour	
-4066	16	993	arrête	
-4066	17	6925	r?	label after '=' unclear; last digit long s = 5
-4066	18	362	l'	
+4066	13	9092	qu'on	3/9 ambiguous in this hand
+4066	14	3607	fait	3/9 ambiguous in this hand
+4066	15	3123	pour	written like 3129; 3 looks like 9 in this hand; 3123 = pour in 4063, 4065
+4066	16	993	arrête	3/9 ambiguous in this hand
+4066	17	6925	er	marked '='; label unclear here, value from 4067 (6925 = er); last digit long s = 5; 3/9 ambiguous in this hand
+4066	18	362	l'	3/9 ambiguous in this hand
 4066	19	6711	él	
-4066	20	3413	an	marked '='
+4066	20	3413	an	marked '='; 3/9 ambiguous in this hand
 4066	21	1284	national	
 4066	22	7688	il	
-4066	23	4634	prend	
+4066	23	4634	prend	3/9 ambiguous in this hand
 4066	24	2260	au contraire	
 4066	25	8528	un	5 as long s
-4066	26	8317	développement	
-4066	27	6292	qu'	
+4066	26	8317	développement	3/9 ambiguous in this hand
+4066	27	6292	qu'	3/9 ambiguous in this hand
 4066	28	2262	aucune	
-4066	29	6749	force	
+4066	29	6749	force	3/9 ambiguous in this hand
 4066	30	7052	ne peut	5 as long s
-4066	31	689	désormais	
-4066	32	994	arrête	
+4066	31	689	désormais	3/9 ambiguous in this hand
+4066	32	994	arrête	3/9 ambiguous in this hand
 4066	33	482	r	marked '='
-4066	34	191	il n'y a	
-4066	35	8192	d'autre	
+4066	34	191	il n'y a	3/9 ambiguous in this hand
+4066	35	8192	d'autre	3/9 ambiguous in this hand
 4066	36	5226	moyen	5 as long s
 4066	37	7257	pour le	third digit long s = 5
-4066	38	8835	maîtrise	last digit long s = 5
+4066	38	8835	maîtrise	last digit long s = 5; 3/9 ambiguous in this hand
 4066	39	482	r	marked '=', label 'er'?
-4066	40	7799	que de	reading uncertain (7799 = change in 4063)
-4066	41	4636	prendre	
-4066	42	3003	le	
-4066	43	8900	pas	
-4066	44	2259	d'avance	third digit long s = 5
-4066	45	6398	je	
+4066	40	7799	que de	reading uncertain (7799 = change in 4063); 3/9 ambiguous in this hand
+4066	41	4636	prendre	3/9 ambiguous in this hand
+4066	42	3003	le	3/9 ambiguous in this hand
+4066	43	8900	pas	3/9 ambiguous in this hand
+4066	44	2259	d'avance	third digit long s = 5; 3/9 ambiguous in this hand
+4066	45	6398	je	3/9 ambiguous in this hand
 4066	46	4655	voudrais	55 as long s
-4066	47	1905	bien	last digit long s = 5
-4066	48	4436	que l'	
+4066	47	1905	bien	last digit long s = 5; 3/9 ambiguous in this hand
+4066	48	4436	que l'	3/9 ambiguous in this hand
 4066	49	2766	Empereur	
-4066	50	7023	s'en	
-4066	51	4293	per	Italian/Latin syllable 'per-sua-da'
-4066	52	4961	sua	marked '='
-4066	53	5942	da	marked '='; 5 as long s
-4066	54	1369	t	marked '=', label unclear (persuadât)
+4066	50	7023	s'en	3/9 ambiguous in this hand
+4066	51	4293	per	Italian/Latin syllable 'per-sua-da'; 3/9 ambiguous in this hand
+4066	52	4961	sua	marked '='; 3/9 ambiguous in this hand
+4066	53	5942	da	marked '='; 5 as long s; 3/9 ambiguous in this hand
+4066	54	1369	t	marked '=', label unclear (persuadât); 3/9 ambiguous in this hand
 4066	55	1725	j'ai	last digit long s = 5
 4066	56	5550	toujours	5 as long s
-4066	57	3607	fait	
-4066	58	5569	tout	5 as long s
-4066	59	3485	ce que j'ai pu	last digit long s = 5
+4066	57	3607	fait	3/9 ambiguous in this hand
+4066	58	5569	tout	5 as long s; 3/9 ambiguous in this hand
+4066	59	3485	ce que j'ai pu	last digit long s = 5; 3/9 ambiguous in this hand
 4066	60	7262	pour lui	
-4066	61	6849	être	
+4066	61	6849	être	3/9 ambiguous in this hand
 4066	62	1562	agréable	middle digit long s = 5
-4066	63	4034	mais je	
-4066	64	2236	ne	
-4066	65	326	puis	
+4066	63	4034	mais je	3/9 ambiguous in this hand
+4066	64	2236	ne	3/9 ambiguous in this hand
+4066	65	326	puis	3/9 ambiguous in this hand
 4066	66	8821	pas	
-4066	67	308	foule	
+4066	67	308	foule	3/9 ambiguous in this hand
 4066	68	482	r	marked '='
 4066	69	6461	aux	
 4066	70	2888	pieds	
-4066	71	6669	un	
-4066	72	7036	sentiment	
+4066	71	6669	un	3/9 ambiguous in this hand
+4066	72	7036	sentiment	3/9 ambiguous in this hand
 4066	73	1284	national	
-4066	74	3027	si	
-4066	75	299	fortement	
+4066	74	3027	si	3/9 ambiguous in this hand
+4066	75	299	fortement	3/9 ambiguous in this hand
 4066	76	2047	prononcé	
-4066	77	942	demain	annotation 'par =' and struck words beside
-4066	78	6939	je	reading uncertain
-4066	79	723	serais	
-4066	80	6749	forcé	
+4066	77	942	demain	annotation 'par =' and struck words beside; 3/9 ambiguous in this hand
+4066	78	6939	je	reading uncertain; 3/9 ambiguous in this hand
+4066	79	723	serais	3/9 ambiguous in this hand
+4066	80	6749	forcé	3/9 ambiguous in this hand
 4066	81	8165	de	last digit long s = 5; struck label beside
-4066	82	4636	prendre	
-4066	83	9349	un	
-4066	84	2099	par	
-4066	85	9393	ti	label '=is'? reading uncertain
-4066	86	7376	dis	
+4066	82	4636	prendre	3/9 ambiguous in this hand
+4066	83	9349	un	3/9 ambiguous in this hand
+4066	84	2099	par	3/9 ambiguous in this hand
+4066	85	9393	ti	label '=is'? reading uncertain; 3/9 ambiguous in this hand
+4066	86	7376	dis	3/9 ambiguous in this hand
 4066	87	7111	moi	
-4066	88	3027	si	
-4066	89	4589	tu	third digit long s = 5
-4066	90	9359	sais	
-4066	91	993	quelque chose	reading uncertain (993 = arrête above)
+4066	88	3027	si	3/9 ambiguous in this hand
+4066	89	4589	tu	third digit long s = 5; 3/9 ambiguous in this hand
+4066	90	9359	sais	3/9 ambiguous in this hand
+4066	91	337	quelque chose	read as 99ʒ; in this hand 3 looks like 9 (cf. 3003 le written 9009); 337 = quelque chose in 4067
+4067	1	3822	La	2 in hooked form
+4067	2	260	position	
+4067	3	491	est	
+4067	4	3229	in	
+4067	5	7592	ten	third digit long s = 5
+4067	6	3815	able	last digit long s = 5
+4067	7	3003	le	
+4067	8	2815	ministère	last digit long s = 5
+4067	9	9289	vient de	
+4067	10	3865	don?	label unclear (':ne'?); last digit long s = 5; uncertain
+4067	11	1550	donne	label 'donne'; 1550 = donné in 4068; 55 as long s
+4067	12	482	r	
+4067	13	1771	sa	
+4067	14	1468	démission	
+4067	15	9489	vu les	
+4067	16	1084	nouvelle	
+4067	17	9257	qui	third digit long s = 5
+4067	18	997	arrive	
+4067	19	1099	nt	
+4067	20	3058	de	third digit long s = 5
+4067	21	7831	Paris	
+4067	22	1725	j'ai	last digit long s = 5
+4067	23	1902	besoin	
+4067	24	8165	de	last digit long s = 5
+4067	25	4806	savoir	2806 = savoir in 4062: homophone or misreading
+4067	26	4259	si les	third digit long s = 5
+4067	27	6611	troupes	
+4067	28	1834	sont	
+4067	29	2708	embarqué	
+4067	30	6857	et si	third digit long s = 5
+4067	31	7157	moment	third digit long s = 5
+4067	32	2690	du	
+4067	33	3839	départ	
+4067	34	8587	est	third digit long s = 5
+4067	35	7340	fixé	
+4067	36	10221	Nigra	
+4067	37	503	et	5 as long s
+4067	38	1042	vi	
+4067	39	6260	mer	
+4067	40	792	ca	
+4067	41	2127	ti	marked '='
+4067	42	2022	propos	
+4067	43	2990	ent	marked '='
+4067	44	663	des	
+4067	45	3155	choses	55 as long s
+4067	46	3212	impossibles	
+4067	47	7986	à	
+4067	48	6522	exécute	5 as long s
+4067	49	482	r	marked '='
+4067	50	7376	dis	
+4067	51	7111	moi	
+4067	52	3027	si	
+4067	53	4589	tu	third digit long s = 5
+4067	54	1011	as	
+4067	55	337	quelque chose	
+4067	56	8008	à me	
+4067	57	2022	propos	
+4067	58	6925	er	marked '='; last digit long s = 5
+4068	1	6261	merci	
+4068	2	1034	de	
+4068	3	882	tes	
+4068	4	3843	dépêches	
+4068	5	1725	j'ai	last digit long s = 5
+4068	6	1281	écrit	
+4068	7	3843	dépêche	
+4068	8	709	à l'	
+4068	9	2766	Empereur	
+4068	10	285	accepte	last digit long s = 5
+4068	11	5559	tous	three 5s as long s
+4068	12	2573	conditions	middle digit long s = 5
+4068	13	2815	ministère	last digit long s = 5
+4068	14	7956	a	third digit long s = 5
+4068	15	1550	donné	55 as long s
+4068	16	1468	démission	
+4068	17	8395	je l'ai	last digit long s = 5
+4068	18	285	accepté	last digit long s = 5
+4068	19	3800	nommé	
+4068	20	10087	Gal Cialdini	
+4068	21	3123	pour	
+4068	22	6753	former	middle digit long s = 5
+4068	23	1081	nouveau	
+4068	24	2815	ministère	last digit long s = 5
+4068	25	7761	nous	
+4068	26	3211	allons	
+4068	27	473	avoir	
+4068	28	2748	guerre	
+4068	29	1681	civile	
+4068	30	5204	tâche	5 as long s
+4068	31	6170	rons	marked '='
+4068	32	421	de nous	
+4068	33	2150	tirer d'affaire	5 as long s
+4068	34	6339	je	
+4068	35	6995	te	last digit long s = 5
+4068	36	2384	préviens	
+4068	37	9221	que	
+4068	38	3123	pour	
+4068	39	3952	comble	third digit long s = 5
+4068	40	3058	de	third digit long s = 5
+4068	41	7220	bonheur	
+4068	42	8861	on me	
+4068	43	7977	a	
+4068	44	1949	laissé	
+4068	45	6863	évader	
+4068	46	7926	Garibaldi	
+4068	47	1280	écris	
+4068	48	7111	moi	
+4068	49	3027	si	
+4068	50	2766	Empereur	
+4068	51	491	est	
+4068	52	7648	content	
+4068	53	941	de ma	
+4068	54	3843	dépêche	
+4068	55	4214	s'il	
+4068	56	3634	a envoyé	label struck through and rewritten; clear text 'a envoyé'
+4068	57	8888	ordre	
+4068	58	6929	à ses	
+4068	59	6611	troupes	
+4068	60	2844	et ce	
+4068	61	4414	qu'il	
+4068	62	2649	dit	
+4068	63	1034	de	
+4068	64	7926	Garibaldi	
+4068	65	6863	évadé	
+4068	66	3699	ceci	
+4068	67	6313	ressemble	
+4068	68	182	à	
+4068	69	9556	Ferrare	55 as long s

@@ -2533,7 +2533,7 @@ frame	pos	code	value	note
 4136	30	8951	pour	aligned
 4136	31	13094	Nigra	aligned
 4136	32	9929	sois	aligned
-4136	33	10818	sûr	aligned
+4136	33	10818	sûr	aligned; 10828 = sûr (labelled) in 4140: one of the two is misread
 4136	34	7889	qu'il	aligned
 4136	35	4015	sera	aligned
 4136	36	9653	changé	aligned
@@ -2627,7 +2627,7 @@ frame	pos	code	value	note
 4138	81	8388	regardent	aligned; uncertain
 4138	82	1716	?	aligned; not placed; uncertain
 4138	83	6985	les	aligned
-4138	84	11512	ordres	aligned; uncertain
+4138	84	11512	ordres	aligned; 11512 = ordre (labelled) in 4140
 4138	85	3312	religieux	aligned; uncertain
 4138	86	7664	qu'il a	aligned; uncertain
 4138	87	5116	déjà	aligned (5116 = déjà in 4103)
@@ -2672,3 +2672,43 @@ frame	pos	code	value	note
 4139	35	6587	Pra	aligned; labelled 'Pra' on 4137
 4139	36	54	n	labelled 'n' on 4137
 4139	37	7155	gins	labelled 'gins' on 4137
+4140	1	9463	je vous préviens	
+4140	2	7747	que j'ai	
+4140	3	8751	fait part	8501 = fais in 4121; uncertain
+4140	4	9376	ir	marked '='
+4140	5	4170	un	
+4140	6	3841	employé	
+4140	7	8951	pour	
+4140	8	6587	Pra	
+4140	9	54	n	labelled 'n' and marked '='
+4140	10	7155	gins	
+4140	11	7070	pour	
+4140	12	643	te	
+4140	13	8375	porte	
+4140	14	744	ce que	
+4140	15	10698	tu	
+4140	16	10238	sais	written 10238 with 3 corrected over 8
+4140	17	2484	et	
+4140	18	9074	afin que	
+4140	19	10698	tu	
+4140	20	9929	sois	
+4140	21	10828	sûr	10818 = sûr in 4136; uncertain
+4140	22	7912	que	
+4140	23	13094	Nigra	
+4140	24	4015	sera	
+4140	25	9653	changé	
+4140	26	760	voyant	
+4140	27	10698	tu	
+4140	28	1828	ne le	
+4140	29	239	crois	
+4140	30	7795	pas	
+4140	31	5034	je lui ai	
+4140	32	2830	envoyé	
+4140	33	11512	ordre	11512 = ordres in 4138
+4140	34	799	à	
+4140	35	7770	Paris	
+4140	36	7408	de faire	
+4140	37	1943	nouvelle	
+4140	38	4884	demande	
+4140	39	8906	pour être	
+4140	40	9653	changé	

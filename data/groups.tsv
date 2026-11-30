@@ -3148,3 +3148,37 @@ frame	pos	code	value	note
 4158	12	5894	arriver	5894 = arrives in 4118
 4158	13	4989	je	
 4158	14	3815	embrasse	label 'je embrasse'
+4160	1	13094	Nigra	
+4160	2	8986	pour le moment	
+4160	3	6614	doit	label 'dit'; clear text 'doit'; 6614 aligned 'doit' in 4139
+4160	4	2594	venir	
+4160	5	10299	Rome	
+4160	6	4989	je	
+4160	7	6139	saurai	
+4160	8	643	te	
+4160	9	442	dire	
+4160	10	2363	quelque chose	
+4160	11	5925	après	
+4161	1	9463	je vous préviens	
+4161	2	7912	que	
+4161	3	13093	Nigra?	label 'Nicotera'; clear text 'Nigra'; 13094 = Nigra elsewhere: one digit off; uncertain
+4161	4	9301	ira	
+4161	5	6925	Paris	
+4161	6	2756	présente	
+4161	7	2364	r	
+4161	8	6196	ses	
+4161	9	11869	lettres de rappel	
+4161	10	1777	car je	
+4161	11	5068	le	
+4161	12	2830	envoie	
+4161	13	3411	au plus tôt	
+4161	14	799	à	
+4161	15	2105	Pétersbourg	
+4161	16	8986	pour le moment	
+4161	17	10270	je ne	
+4161	18	4066	nomme	
+4161	19	8234	rais	
+4161	20	205	aucun	
+4161	21	1359	ministre	
+4161	22	6716	à	
+4161	23	7770	Paris	

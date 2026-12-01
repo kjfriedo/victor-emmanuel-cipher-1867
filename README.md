@@ -135,9 +135,9 @@ All cipher telegrams in frames 4062–4170 are transcribed, plus the minute on 4
 | key | pages with groups | groups | distinct codes | confirmed at 2+ places | conflicts |
 |---|---|---|---|---|---|
 | A (1867–1868) | 28 | 1,468 | 761 | 219 | 8 |
-| B (1870–1877) | 43 | 1,645 | 868 | 208 | 34 |
+| B (1870–1877) | 43 | 1,647 | 869 | 209 | 34 |
 | C (1873) | 1 | 135 | 106 | 15 | 1 |
-| D (1878) | 2 | 99 | 73 | 11 | 1 |
+| D (1878) | 2 | 102 | 76 | 12 | 0 |
 
 These counts are per page: a telegram that runs over two or three pages counts once per page. About forty more frames are in clear, empty, or second exposures; `telegrams.tsv` lists them all.
 

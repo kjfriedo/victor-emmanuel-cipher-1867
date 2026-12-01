@@ -89,6 +89,8 @@ def build(rows):
             status = "single"
         if uncertain and status != "conflict":
             status += "+uncertain"
+        if all("aligned" in (r.get("note") or "") for r in occ):
+            status += "+aligned_only"  # no written label anywhere: value inferred from a clear text
         out.append({
             "code": code,
             "value": " | ".join(v for v, _ in values.most_common()),

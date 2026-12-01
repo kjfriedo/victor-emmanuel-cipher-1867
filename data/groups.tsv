@@ -531,7 +531,7 @@ frame	pos	code	value	note
 4070	58	5152	pas	
 4070	59	8693	la	
 4070	60	5893	réaction	
-4070	61	8575	et qui	
+4070	61	8575	ce qui	corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 8575 / et qui
 4070	62	4224	marche	
 4070	63	1494	ra	
 4070	64	6036	dans le	
@@ -731,7 +731,7 @@ frame	pos	code	value	note
 4073	45	3860	les	
 4073	46	5714	trois	
 4073	47	3155	choses	
-4073	48	1459	aussitôt	
+4073	48	1459	aussi	corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 1459 / aussitôt
 4073	49	2815	ministère	
 4073	50	3607	fait	
 4073	51	3606	fais	
@@ -943,7 +943,7 @@ frame	pos	code	value	note
 4078	68	7615	tenté	5 as long s
 4078	69	7715	contre	5 as long s
 4078	70	7838	Rome	
-4078	71	1834	est	label unclear ('tout'?); clear text 'est'; 1834 = sont elsewhere; uncertain
+4078	71	1834	tous	label unclear ('tout'?); clear text 'est'; 1834 = sont elsewhere; uncertain; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 1834 / est
 4078	72	6185	violation	5 as long s
 4078	73	2784	droit	
 4078	74	323	public	
@@ -1246,10 +1246,10 @@ frame	pos	code	value	note
 4085	19	5022	yeux	5 as long s
 4085	20	6468	ayant	
 4085	21	1902	besoin	written like 7902
-4085	22	370	entre	written like 970; 370 = outre in 4072; clear text 'entretenir'
+4085	22	370	outre	written like 970; 370 = outre in 4072; clear text 'entretenir'; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 370 / entre
 4085	23	7607	tenir	
 4085	24	8240	dans ces	
-4085	25	7221	bonne	first digit 7 or 1; uncertain
+4085	25	7221	bornes	first digit 7 or 1; uncertain; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 7221 / bonne
 4086	1	7405	disposition	5 as long s
 4086	2	3651	je vous prie de	written like 9651 (3 like 9); 3651 in 4077
 4086	3	5602	influence	5 as long s
@@ -1518,7 +1518,7 @@ frame	pos	code	value	note
 4097	10	5467	bientôt	
 4097	11	8701	et de	
 4097	12	4163	toute	
-4097	13	3661	manière	
+4097	13	5661	manière	corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 3661 / manière
 4097	14	11146	tâcherai	
 4097	15	9393	résoudre	
 4097	16	4855	la	
@@ -1596,7 +1596,7 @@ frame	pos	code	value	note
 4103	34	9575	?	label unclear; uncertain
 4103	35	6716	à	
 4103	36	10299	Rome	
-4103	37	4629	et ils	first pass; uncertain
+4103	37	4629	et il	first pass; uncertain; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 4629 / et ils
 4103	38	2670	veulent	
 4103	39	10213	s'en	
 4103	40	9634	charge	
@@ -1660,7 +1660,7 @@ frame	pos	code	value	note
 4108	3	11666	Vim	
 4108	4	2840	er	
 4108	5	9734	cat	
-4108	6	8739	i	label like 'e'; 6100 = i in 4106
+4108	6	8739	é	label like 'e'; 6100 = i in 4106; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 8739 / i
 4108	7	9216	qui	
 4108	8	5578	dit	
 4108	9	6921	ne	
@@ -1704,66 +1704,68 @@ frame	pos	code	value	note
 4110	13	7072	Prince	
 4110	14	2110	peut	
 4110	15	3248	rentrer dès aujourd'hui	
-4110	16	8788	par	the last group of tape line 1 (487…) is cut off on the image and not recorded
-4110	17	11066	toutes les	
-4110	18	5692	frontières	
-4110	19	4811	je crois	
-4110	20	5889	Argovie	
-4110	21	9743	ferait	
-4110	22	1302	mieux	
-4110	23	3127	d'	
-4110	24	5660	attendre	
-4110	25	4096	un peu	
-4110	26	1296	mais il	
-4110	27	7081	est	
-4110	28	11977	libre	
-4110	29	9466	je vous	
-4110	30	8465	autorise	
-4110	31	5068	le	
-4110	32	442	dire	
-4110	33	10364	je ne me	
-4110	34	2753	prête	
-4110	35	8237	rai	
-4110	36	799	à	
-4110	37	105	aucune mesure	label 'au moins', corrected in the margin to 'aucune mesure 105'
-4110	38	2411	d'exception	
-4110	39	8193	raison	
-4110	40	9103	de plus	
-4110	41	8951	pour	
-4110	42	2830	envoi	
-4110	43	9189	décidé	
-4110	44	3289	aide de camp	
-4110	45	10352	signé	
-4110	46	9012	Ad	
-4110	47	3778	el	
-4110	48	6947	on	
-4110	49	6933	je	
-4110	50	7436	t'	
-4110	51	2830	envoie	
-4110	52	9645	cette	
-4110	53	7054	dépêche	
-4110	54	2160	qui me	
-4110	55	9894	semble	
-4110	56	7546	de	
-4110	57	6419	bon augure	
-4110	58	71	mais	
-4110	59	1210	vu le	
-4110	60	269	état actuel	
-4110	61	4769	des choses	
-4110	62	4989	je	
-4110	63	643	te	
-4110	64	5244	conseille	
-4110	65	2833	avoir	
-4110	66	8701	et de	a group 'prudence' (28…) at the end of tape line 4 is cut off and not recorded
-4110	67	5660	attendre	
-4110	68	4348	encore	
-4110	69	10917	tout en	
-4110	70	566	disant	
-4110	71	2363	quelque chose	
-4110	72	7011	de	
-4110	73	1521	Grévy	
-4110	74	799	à	
-4110	75	13002	Mac-Mahon	
+4110	16	487?	?	partly cut group at the end of tape line 1, omitted in the first reading; restored as a placeholder after second reader (ChatGPT audit, 30 Nov 2026)
+4110	17	8788	par	the last group of tape line 1 (487…) is cut off on the image and not recorded
+4110	18	11066	toutes les	
+4110	19	5692	frontières	
+4110	20	4811	je crois	
+4110	21	5889	Argovie	
+4110	22	9743	ferait	
+4110	23	1302	mieux	
+4110	24	3127	d'	
+4110	25	5660	attendre	
+4110	26	4096	un peu	
+4110	27	1296	mais il	
+4110	28	7081	est	
+4110	29	11977	libre	
+4110	30	9466	je vous	
+4110	31	8465	autorise	
+4110	32	5068	le	
+4110	33	442	dire	
+4110	34	10364	je ne me	
+4110	35	2753	prête	
+4110	36	8237	rai	
+4110	37	799	à	
+4110	38	105	aucune mesure	label 'au moins', corrected in the margin to 'aucune mesure 105'
+4110	39	2411	d'exception	
+4110	40	8193	raison	
+4110	41	9103	de plus	
+4110	42	8951	pour	
+4110	43	2830	envoi	
+4110	44	9189	décidé	
+4110	45	3289	aide de camp	
+4110	46	10352	signé	
+4110	47	9012	Ad	
+4110	48	3778	el	
+4110	49	6947	on	
+4110	50	6933	je	
+4110	51	7436	t'	
+4110	52	2830	envoie	
+4110	53	9645	cette	
+4110	54	7054	dépêche	
+4110	55	2160	qui me	
+4110	56	9894	semble	
+4110	57	7546	de	
+4110	58	6419	bon augure	
+4110	59	71	mais	
+4110	60	1210	vu le	
+4110	61	269	état actuel	
+4110	62	4769	des choses	
+4110	63	4989	je	
+4110	64	643	te	
+4110	65	5244	conseille	
+4110	66	2833	avoir	
+4110	67	28?	prudence?	partly covered group (pruden…), omitted in the first reading; restored as a placeholder after second reader (ChatGPT audit, 30 Nov 2026)
+4110	68	8701	et de	a group 'prudence' (28…) at the end of tape line 4 is cut off and not recorded
+4110	69	5660	attendre	
+4110	70	4348	encore	
+4110	71	10917	tout en	
+4110	72	566	disant	
+4110	73	2363	quelque chose	
+4110	74	7011	de	
+4110	75	1521	Grévy	
+4110	76	799	à	
+4110	77	13002	Mac-Mahon	
 4111	1	6933	je	
 4111	2	3316	reçois	first pass; uncertain
 4111	3	6669	à l'instant	first pass; uncertain
@@ -1828,13 +1830,13 @@ frame	pos	code	value	note
 4112	4	8195	rai	marked '='; 8237 = rai elsewhere; first pass; uncertain
 4112	5	10946	sur lui	first pass; uncertain
 4112	6	10909	tout le	first pass; uncertain
-4112	7	6505	odieux	first pass; uncertain
+4112	7	6305	odieux	first pass; uncertain; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 6505 / odieux
 4112	8	5147	d'une	first pass; uncertain
 4112	9	2585	perturb	first pass; uncertain
 4112	10	6880	ation	marked '='; first pass; uncertain
-4112	11	2161	apportée	same reading as 'il' above: one of the two is misread; uncertain
-4112	12	5629	au sein	label 'e'?; first pass; uncertain
-4112	13	321	du	first pass; uncertain
+4112	11	2161	apporté	same reading as 'il' above: one of the two is misread; uncertain; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 2161 / apportée
+4112	12	5629	e	label 'e'?; first pass; uncertain; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 5629 / au sein
+4112	13	321	au	first pass; uncertain; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 321 / du
 4112	14	9863	sein?	first pass; uncertain
 4112	15	3505	du	first pass; uncertain
 4112	16	7783	parti	first pass; uncertain
@@ -2134,7 +2136,7 @@ frame	pos	code	value	note
 4119	76	671	commence	
 4119	77	1237	rai	
 4119	78	6476	à	
-4119	79	7436	t'	
+4119	79	7436	-	corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 7436 / t'
 4119	80	7055	en	
 4119	81	2830	envoyer	
 4119	82	4215	une	
@@ -2486,7 +2488,7 @@ frame	pos	code	value	note
 4134	47	6947	ou	aligned
 4134	48	446	directement	aligned
 4134	49	6925	à Paris	aligned; 6925 = à Paris in 4136 (and Paris in 4123): the clear text order differs slightly
-4134	50	8800	une?	aligned; uncertain
+4134	50	8800	une?	aligned; uncertain; second reader: word order in the clear text (… par une personne à Paris) does not fit this alignment
 4134	51	2124	personne	aligned
 4134	52	2141	il	aligned
 4134	53	9712	faut	aligned; uncertain
@@ -2513,7 +2515,7 @@ frame	pos	code	value	note
 4136	10	6400	si je	aligned (6400 = si tu? in 4119)
 4136	11	3179	puis	aligned
 4136	12	5497	enverrai	aligned; 5497 = invite in key A (different key)
-4136	13	6925	à Paris	aligned
+4136	13	6925	Paris?	aligned; second reader: 6925 = Paris (labelled) in 4161; 'à' not shown to belong to this group
 4136	14	1210	mais	aligned
 4136	15	8379	plus probable	aligned
 4136	16	2843	à	aligned
@@ -2681,7 +2683,7 @@ frame	pos	code	value	note
 4140	7	8951	pour	
 4140	8	6587	Pra	
 4140	9	54	n	labelled 'n' and marked '='
-4140	10	7155	gins	
+4140	10	7155	gin	corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 7155 / gins
 4140	11	7070	pour	
 4140	12	643	te	
 4140	13	8375	porte	
@@ -2849,7 +2851,7 @@ frame	pos	code	value	note
 4147	49	1777	car je	aligned
 4147	50	6183	serais	aligned
 4147	51	5293	content	aligned
-4147	52	3155	d'en	aligned; uncertain
+4147	52	3155	d'en?	aligned; uncertain; second reader: group boundary with 6988 (= r, labelled twice) unresolved
 4147	53	6988	finir?	aligned; 6988 = r (labelled) in 4151: alignment here uncertain
 4147	54	2819	avec	aligned
 4147	55	6943	mes	aligned
@@ -3024,7 +3026,7 @@ frame	pos	code	value	note
 4154	21	7023	des	
 4154	22	1113	circonstances	
 4154	23	9739	favorables	
-4154	24	4037	se	
+4154	24	4037	de	corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 4037 / se
 4154	25	2752	présent	
 4154	26	11695	ent	label unclear ('ent'); uncertain
 4154	27	8640	et j'	label 'et j'' : 8640 = et je in 4117, 4123
@@ -3091,7 +3093,7 @@ frame	pos	code	value	note
 4155	32	8986	pour le moment	
 4155	33	10582	décorations	
 4155	34	4884	demandé	
-4155	35	2632	es	label 's'
+4155	35	2632	s	label 's'; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 2632 / es
 4155	36	9466	je vous	
 4155	37	3815	embrasse	
 4155	38	13420	Victor Emmanuel	
@@ -3276,7 +3278,7 @@ frame	pos	code	value	note
 4363	27	2402	actif	
 4363	28	243	on	label first read 'ou', corrected from the code book 400AP/169 R02
 4363	29	2741	calculé	
-4363	30	331	les	'70000 f' in clear; label first read 'le', corrected from the code book 400AP/169 R02
+4363	30	331	le	'70000 f' in clear; label first read 'le', corrected from the code book 400AP/169 R02; corrected by second reader (ChatGPT audit, 30 Nov 2026); first reading 331 / les
 4363	31	751	ren	'751-1411'; label first read 'tenti?', corrected from the code book 400AP/169 R02
 4363	32	1411	te	second part of the same word; uncertain; label first read '?', corrected from the code book 400AP/169 R02
 4363	33	620	non	
@@ -3299,50 +3301,53 @@ frame	pos	code	value	note
 4364	9	1367	justifie	
 4364	10	445	date	
 4364	11	1154	et	
-4364	12	291	touché	
-4364	13	287	si	
-4364	14	243	on	
-4364	15	331	les	
-4364	16	2731	a	
-4364	17	962	encore	
-4364	18	2239	il faut	
-4364	19	2741	calculer	
-4364	20	2488	cours	
-4364	21	2141	jour	
-4364	22	283	signature	
-4364	23	620	non	
+4364	12	43	?	43-750-223 over struck words, omitted in the first reading; restored after second reader (ChatGPT audit, 30 Nov 2026)
+4364	13	750	?	see 43
+4364	14	223	?	see 43
+4364	15	291	touché	
+4364	16	287	si	
+4364	17	243	on	
+4364	18	331	les	
+4364	19	2731	a	
+4364	20	962	encore	
+4364	21	2239	il faut	
+4364	22	2741	calculer	
+4364	23	2488	cours	
 4364	24	2141	jour	
-4364	25	569	mort	
-4364	26	834	au	
-4364	27	1415	toute	
-4364	28	1367	justice	
-4364	29	973	espère	
-4364	30	99	vous	
-4364	31	838	aurez	
-4364	32	729	ainsi	
-4364	33	2777	augmentation	
-4364	34	2402	actif	
-4364	35	287	si	
-4364	36	753	valait	
-4364	37	580	moins	
-4364	38	440	quant	
-4364	39	230	on a	
-4364	40	2399	ven	
-4364	41	936	du	
-4364	42	1205	ou	label first read 'au', corrected from the code book 400AP/169 R02
-4364	43	833	aujourd'hui	
-4364	44	1095	aurait	
-4364	45	243	on	
-4364	46	114	porté	
-4364	47	1601	à ce	label first read 'à la', corrected from the code book 400AP/169 R02
-4364	48	2488	cours	
-4364	49	2120	à	
-4364	50	2402	actif	
-4364	51	930	?	uncertain
-4364	52	909	certes	label first read 'cette', corrected from the code book 400AP/169 R02
-4364	53	620	non	
-4364	54	2102	insistez	
-4364	55	287	si	
-4364	56	783	vous	
-4364	57	1694	paraît	label first read 'pouvait', corrected from the code book 400AP/169 R02
-4364	58	1367	justifier	
+4364	25	283	signature	
+4364	26	620	non	
+4364	27	2141	jour	
+4364	28	569	mort	
+4364	29	834	au	
+4364	30	1415	toute	
+4364	31	1367	justice	
+4364	32	973	espère	
+4364	33	99	vous	
+4364	34	838	aurez	
+4364	35	729	ainsi	
+4364	36	2777	augmentation	
+4364	37	2402	actif	
+4364	38	287	si	
+4364	39	753	valait	
+4364	40	580	moins	
+4364	41	440	quant	
+4364	42	230	on a	
+4364	43	2399	ven	
+4364	44	936	du	
+4364	45	1205	ou	label first read 'au', corrected from the code book 400AP/169 R02
+4364	46	833	aujourd'hui	
+4364	47	1095	aurait	
+4364	48	243	on	
+4364	49	114	porté	
+4364	50	1601	à ce	label first read 'à la', corrected from the code book 400AP/169 R02
+4364	51	2488	cours	
+4364	52	2120	à	
+4364	53	2402	actif	
+4364	54	930	?	uncertain
+4364	55	909	certes	label first read 'cette', corrected from the code book 400AP/169 R02
+4364	56	620	non	
+4364	57	2102	insistez	
+4364	58	287	si	
+4364	59	783	vous	
+4364	60	1694	paraît	label first read 'pouvait', corrected from the code book 400AP/169 R02
+4364	61	1367	justifier	

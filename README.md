@@ -87,6 +87,43 @@ The notes in `groups.tsv` mark each of these. The three disagreements may be the
 
 So key D is confirmed as R01/R02 of 400AP/169. The book was still in use in 1878, sixteen years after it was made.
 
+## Second reader (audit of 30 November 2026)
+A second reader (ChatGPT) checked a sample of 446 groups against the images, blind to the first reading, and checked all 73 key D entries against the code book. The results are in `audit/2026-11-30_second_reader/`; the images are not included.
+
+**Error rate on the random sample** (150 groups; only rows where both the number and the label could be read and the group was correctly located):
+
+| key | definite differences |
+|---|---|
+| A | 2 / 56 (3.6 %) |
+| B | 2 / 45 (4.4 %) |
+| C | 0 / 14 |
+| D | 1 / 6 |
+
+**All 17 definite differences are corrected** in `groups.tsv`, and each note keeps the first reading. Two are wrong digits (4097:13 3661 → **5661**, a long-s 5; 4112:7 6505 → **6305**). The other fifteen are labels, for example:
+- 8575 *ce qui*, not *et qui*;
+- 7221 *bornes*, not *bonne*;
+- 8739 *é*, not *i*;
+- 4037 *de*, not *se*;
+- 7155 *gin*, not *gins*;
+- 331 *le*. I had normalised it to *les* from the code book; the minute has *le*.
+
+**Positions.** Three groups that were cut off or covered on the images had been left out:
+- 4110: 487… and 28… *prudence*;
+- 4364: 43-750-223.
+
+They are now placeholders, and the later positions are renumbered. On 4364 the second reader also counts struck-out numbers as groups; here only the numbers that stand are counted.
+
+**Aligned values are not confirmed.** The second reader checked the nine clear-text sheets for the eight pages without labels. In 33 of 36 rows the value fits the clear text, but the boundaries between groups are not proven. Three rows do not fit:
+- 4134:50 (word order);
+- 4136:13 (6925 is *Paris* where it has a label, not *à Paris*);
+- 4147:52 (boundary with 6988 = *r*).
+
+In `dictionary_B.tsv`, the 187 codes that never have a written label are marked `aligned_only`. Treat them as proposals, not as readings.
+
+**Conflicts are kept, not forced.** The second reader confirms that several codes really carry two labels in the documents. Examples are 2095 *par rapport* / *en général*, 6360 *encore* / *doit*, and 8640 *et je* / *déjà*. These may be the clerks' slips or the code's homophony, and the dictionaries keep both values.
+
+**Key D against the book.** 72 of the 73 book entries are confirmed; the last suffix of 1625 is illegible. In the minute, 729 may be 7?9 (2 or 9), so the 729 disagreement may be a misreading of the minute, not of the book.
+
 ## Reading conventions
 - Several clerks write **5 as a long ſ**. Every such digit is noted in `groups.tsv`. In one hand (frames 4066, 4085, 4086) 3 looks like 9 and 1 like 7; the notes say where this was corrected from another telegram.
 - The value is the word written above the group, copied as written. Where it disagrees with the plaintext below, the note says so.
@@ -111,7 +148,7 @@ These counts are per page: a telegram that runs over two or three pages counts o
 **What is still weak:**
 - 4103 and 4111–4112 are first passes;
 - key B has 34 conflicts, listed by `build_dictionary.py`;
-- everything is one reader's work and has had no second reader.
+- a second reader checked a 446-group sample (see below); the rest has been read once.
 
 ## Licence
 Tables, script and text: CC BY 4.0, Jozef Krajčovič. The documents themselves: Archives nationales, 400AP/162, cited by frame and not reproduced.

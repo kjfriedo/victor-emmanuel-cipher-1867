@@ -26,7 +26,7 @@ code	value	occurrences	frames	status
 359	de l'	5	4066:4,4078:5,4078:61,4088:13,4089:32	confirmed
 360	de la	2	4078:17,4078:63	confirmed
 362	l' | l	2	4066:18,4069:4	variant
-370	outre | entre	2	4072:16,4085:22	conflict
+370	outre	2	4072:16,4085:22	confirmed
 382	m | me	3	4071:32,4073:41,4088:21	variant
 384	demandé | demande	2	4069:27,4078:14	variant
 387	déjà	1	4077:97	single
@@ -128,7 +128,7 @@ code	value	occurrences	frames	status
 1445	aura | auras	6	4062:23,4070:50,4077:87,4079:21,4081:45,4085:2	variant
 1455	auront	2	4081:24,4081:29	confirmed
 1458	aussi bien	1	4063:17	single
-1459	aussitôt | aurait	3	4073:48,4086:21,4089:56	conflict
+1459	aussi | aurait | aussitôt	3	4073:48,4086:21,4089:56	conflict
 1468	démission	2	4067:14,4068:16	confirmed
 1471	de moi	1	4071:37	single
 1479	démontre	1	4088:18	single
@@ -156,7 +156,7 @@ code	value	occurrences	frames	status
 1771	sa	1	4067:13	single
 1806	flotte	1	4078:18	single
 1814	folie	1	4070:30	single
-1834	sont | est	8	4064:18,4067:28,4070:78,4074:10,4077:64,4078:56,4078:71,4085:10	conflict
+1834	sont | tous	8	4064:18,4067:28,4070:78,4074:10,4077:64,4078:56,4078:71,4085:10	conflict
 1853	repousse	1	4081:7	single
 1860	représente	1	4070:57	single
 1866	flotte	1	4077:28	single
@@ -608,7 +608,7 @@ code	value	occurrences	frames	status
 7202	bis	1	4081:13	single
 7215	bo	1	4073:40	single
 7220	bonheur	1	4068:41	single
-7221	bonne	1	4085:25	single+uncertain
+7221	bornes	1	4085:25	single+uncertain
 7257	pour le	2	4066:37,4087:46	confirmed
 7259	pour les	4	4065:37,4081:48,4081:51,4082:16	confirmed
 7262	pour lui	1	4066:60	single
@@ -700,7 +700,7 @@ code	value	occurrences	frames	status
 8499	peut	2	4077:26,4078:100	confirmed
 8528	un	2	4066:25,4077:12	confirmed
 8573	envoyé | envoie	2	4062:4,4073:56	conflict
-8575	et qui	2	4070:119,4070:61	confirmed
+8575	ce qui | et qui	2	4070:119,4070:61	conflict
 8578	peu de	1	4073:30	single
 8585	france	1	4069:73	single
 8587	est	1	4067:34	single
